@@ -1,0 +1,206 @@
+{
+  "cal_order": "cb1250aae55cde05d6717ecd1e215050c0c42492cf35ee72be19745a015ca287",
+  "queries": 33147,
+  "devices": 6,
+  "reference_rows": 104,
+  "excluded_reference_rows": 0,
+  "component_disjoint_reference_rows": 104,
+  "all_cal_components": 10283,
+  "reference_archive_fields": {
+    "uid": [
+      104
+    ],
+    "logits": [
+      104,
+      3
+    ],
+    "e3": [
+      104,
+      768
+    ],
+    "q14": [
+      104,
+      14
+    ]
+  },
+  "upper_bound_by_group": [
+    {
+      "device": "Amcrest Camera",
+      "protocol": 6,
+      "queries": 2701,
+      "no_reference": 0,
+      "at_least_2rows": 0,
+      "at_least_21rows": 0,
+      "max_rows": 1
+    },
+    {
+      "device": "Amcrest Camera",
+      "protocol": 17,
+      "queries": 5536,
+      "no_reference": 0,
+      "at_least_2rows": 5536,
+      "at_least_21rows": 5536,
+      "max_rows": 63
+    },
+    {
+      "device": "ArloQ Camera",
+      "protocol": 6,
+      "queries": 8174,
+      "no_reference": 0,
+      "at_least_2rows": 8174,
+      "at_least_21rows": 0,
+      "max_rows": 8
+    },
+    {
+      "device": "ArloQ Camera",
+      "protocol": 17,
+      "queries": 772,
+      "no_reference": 0,
+      "at_least_2rows": 772,
+      "at_least_21rows": 0,
+      "max_rows": 4
+    },
+    {
+      "device": "Atomi Coffee Maker",
+      "protocol": 6,
+      "queries": 572,
+      "no_reference": 0,
+      "at_least_2rows": 0,
+      "at_least_21rows": 0,
+      "max_rows": 1
+    },
+    {
+      "device": "Atomi Coffee Maker",
+      "protocol": 17,
+      "queries": 69,
+      "no_reference": 0,
+      "at_least_2rows": 0,
+      "at_least_21rows": 0,
+      "max_rows": 1
+    },
+    {
+      "device": "Globe Lamp",
+      "protocol": 6,
+      "queries": 178,
+      "no_reference": 0,
+      "at_least_2rows": 0,
+      "at_least_21rows": 0,
+      "max_rows": 1
+    },
+    {
+      "device": "Globe Lamp",
+      "protocol": 17,
+      "queries": 2,
+      "no_reference": 0,
+      "at_least_2rows": 0,
+      "at_least_21rows": 0,
+      "max_rows": 1
+    },
+    {
+      "device": "Philips Hue Bridge",
+      "protocol": 6,
+      "queries": 2629,
+      "no_reference": 0,
+      "at_least_2rows": 2629,
+      "at_least_21rows": 0,
+      "max_rows": 4
+    },
+    {
+      "device": "Philips Hue Bridge",
+      "protocol": 17,
+      "queries": 9747,
+      "no_reference": 0,
+      "at_least_2rows": 9747,
+      "at_least_21rows": 0,
+      "max_rows": 5
+    },
+    {
+      "device": "SimCam",
+      "protocol": 6,
+      "queries": 2176,
+      "no_reference": 0,
+      "at_least_2rows": 2176,
+      "at_least_21rows": 0,
+      "max_rows": 8
+    },
+    {
+      "device": "SimCam",
+      "protocol": 17,
+      "queries": 591,
+      "no_reference": 0,
+      "at_least_2rows": 591,
+      "at_least_21rows": 0,
+      "max_rows": 7
+    }
+  ],
+  "zero_refs_upper_bound_screen": 0,
+  "raw_files_seen": 62,
+  "raw_files_needed": 62,
+  "raw_files_check": "path existence only",
+  "prior_TCP_history": {
+    "threshold": 2,
+    "rows": 16430,
+    "inbound": 6027,
+    "quantile": 0.999,
+    "weighted_tail": 0.0,
+    "clock_seconds": 60,
+    "cal_query_order": "9d5143b015409bd4fc029551a46e96d31e0b79776f6fda4dde5ead25ecad01cc",
+    "arrays": {
+      "file": "SOURCE_CAL.npz",
+      "bytes": 4864030,
+      "sha256": "473a45d2a9b56b80b73dc6e7f2a952c87fb4ad6614f3149c2c028197ebe5e758"
+    },
+    "captures": 42,
+    "source_role": "frozen CIC source CAL normal TCP including zero-coded outbound",
+    "target_used": false
+  },
+  "anchor_order": "total / RAW / MS; archived fixed-threshold counts only",
+  "anchors": {
+    "CIC_DEV.normal.q": [
+      96041,
+      99,
+      0
+    ],
+    "CIC_DEV.flood.q": [
+      79056,
+      79056,
+      79052
+    ],
+    "UNSW_DEV.normal.q": [
+      74444,
+      40121,
+      228
+    ],
+    "UNSW_DEV.flood.q": [
+      72553,
+      72543,
+      72543
+    ],
+    "EDGE.normal.q": [
+      20000,
+      16699,
+      18
+    ],
+    "EDGE.HTTP.q": [
+      20000,
+      19966,
+      19965
+    ],
+    "EDGE.UDP.q": [
+      20000,
+      19732,
+      19732
+    ],
+    "EDGE.password.POST": [
+      23608,
+      23606,
+      23590
+    ]
+  },
+  "ref_roster_sha256": "e23e66d1e8a28e41cca5d961bb057c9b041e5b9a9d5f411740702e783b65747a",
+  "ref_data_sha256": "b4859a65df61cf14ccef9ee5f23fa420a7c31afb162ffb929734345f697e53d6",
+  "source_weight": "Frozen class_weights on CAL normal only: device/activity/capture/session, equal mass among nonempty sibling branches",
+  "weight_sha256": "7a257ee726e6a7464a2a0fe70d6f837289685710b1783e312227f769c21815ab",
+  "weight_sum": 1.0,
+  "inputs_checked": "metadata and sealed counts; full four-method score replay pending"
+}

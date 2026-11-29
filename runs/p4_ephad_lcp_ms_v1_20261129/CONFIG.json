@@ -1,0 +1,154 @@
+{
+  "title": "相同冻结检测头与源误报预算下的外部修正方法对照",
+  "methods": [
+    "RAW",
+    "EPHAD_LOF",
+    "LOCAL_CONFORMAL",
+    "CCNR_MS"
+  ],
+  "groups": {
+    "EDGE.normal.q": {
+      "n": 20000,
+      "unit": "packet",
+      "kind": "normal"
+    },
+    "EDGE.HTTP.q": {
+      "n": 20000,
+      "unit": "packet",
+      "kind": "attack"
+    },
+    "EDGE.UDP.q": {
+      "n": 20000,
+      "unit": "packet",
+      "kind": "attack"
+    },
+    "EDGE.password.POST": {
+      "n": 23608,
+      "unit": "login_POST_connection",
+      "kind": "attack"
+    },
+    "CIC_DEV.normal.q": {
+      "n": 96041,
+      "unit": "packet",
+      "kind": "normal"
+    },
+    "CIC_DEV.flood.q": {
+      "n": 79056,
+      "unit": "packet",
+      "kind": "attack"
+    },
+    "UNSW_DEV.normal.q": {
+      "n": 74444,
+      "unit": "packet",
+      "kind": "normal"
+    },
+    "UNSW_DEV.flood.q": {
+      "n": 72553,
+      "unit": "packet",
+      "kind": "attack"
+    }
+  },
+  "query_seeds": [
+    27,
+    127,
+    227
+  ],
+  "head": "FUSION790",
+  "bank": "P4_UNIFIED_HIST_K8192_V1",
+  "alpha_source_weight": 0.01,
+  "weights_sha256": "7a257ee726e6a7464a2a0fe70d6f837289685710b1783e312227f769c21815ab",
+  "uid_order": "cb1250aae55cde05d6717ecd1e215050c0c42492cf35ee72be19745a015ca287",
+  "cal_n": 33147,
+  "comparison": "strictly above anomaly cutoff",
+  "ephad": {
+    "beta": 0.5,
+    "lof_k_max": 20,
+    "k_small": "n-1",
+    "min_n": 2,
+    "neutral": 0.5,
+    "rank": "normal-reference empirical upper-tie count"
+  },
+  "lcp": {
+    "equation": "2.4",
+    "kernel": "Gaussian",
+    "bandwidth": 1,
+    "root_seed": 27,
+    "test_rank": "1-p",
+    "empty": "p=xi"
+  },
+  "target_array_pins": {
+    "CIC_DEV": {
+      "decisions": {
+        "file": "CIC_DEV_DECISIONS.npz",
+        "bytes": 65046182,
+        "sha256": "0fa4cc468eb59ce1e214f0b10c7de9cf1e90132e9fa85757be1dd28bda75e16f"
+      },
+      "histories": {
+        "file": "CIC_DEV_HISTORY.npz",
+        "bytes": 54555122,
+        "sha256": "2eef204ac103cea44a9d827fc48191efb097b92a49bd5b06d82fae0e349a0158"
+      }
+    },
+    "UNSW_DEV": {
+      "decisions": {
+        "file": "UNSW_DEV_DECISIONS.npz",
+        "bytes": 74826542,
+        "sha256": "2afcd68672b8ef4641295624a3b5346f6e8f28bc96666fb4b8805b8820b48e55"
+      },
+      "histories": {
+        "file": "UNSW_DEV_HISTORY.npz",
+        "bytes": 68825522,
+        "sha256": "41ea21eaf292ee978caf6a14fd9495368be766869fa69aa78199d63afb38f09d"
+      }
+    },
+    "EDGE": {
+      "decisions": {
+        "file": "EDGE_DECISIONS.npz",
+        "bytes": 21939870,
+        "sha256": "c7031cccbd1443b215a674ff05b8528c0fb48d0634b566a43e2bf7af73237577"
+      },
+      "histories": {
+        "file": "EDGE_HISTORY.npz",
+        "bytes": 18468722,
+        "sha256": "210ed4afd2e22a55e81528a831d3ee39bffea313a4d92f06542f209594744e32"
+      }
+    },
+    "EDGE_PASSWORD": {
+      "decisions": {
+        "file": "EDGE_PASSWORD_DECISIONS.npz",
+        "bytes": 51032670,
+        "sha256": "893a469e8e50c6c3234e43c615a2c1cb26c057650bcb3b02d37ac38fcc4a3588"
+      },
+      "histories": {
+        "file": "EDGE_PASSWORD_HISTORY.npz",
+        "bytes": 42545522,
+        "sha256": "2a360a4f130f30ca3d261500388468157ca04022b04880638927dd98b7f8bc2b"
+      }
+    }
+  },
+  "v14": {
+    "heads": [
+      "27",
+      "127",
+      "227",
+      "ensemble"
+    ],
+    "p": 4,
+    "kernel": "g(s)=1-(1-s)^4",
+    "lambda_value": 0.25,
+    "cuts": [
+      -23.04324722290039,
+      -23.315204620361328,
+      -22.614715576171875,
+      -23.2497984568278
+    ],
+    "scales": [
+      118.95627975463867,
+      121.3746566772461,
+      122.36117172241211
+    ],
+    "guard": "SYN_AND_NOT_ACK_ALL_DEVICES"
+  },
+  "e_author_commit": "3c55a8224da66b8791805d2f493290cafbab9e42",
+  "scope": "offline; no WSL samples"
+}
