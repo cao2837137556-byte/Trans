@@ -1,0 +1,362 @@
+{
+  "version": 2,
+  "seed": 20261129,
+  "batches": {
+    "preflight_mini_1_legitimate": {
+      "key": "preflight_mini_1_legitimate",
+      "split": "preflight",
+      "profile": "mini",
+      "rep": 1,
+      "n": 30,
+      "seed": 20261140,
+      "condition": "legitimate",
+      "sha256": "2b82b58eea55d0d62fb786b74200769f0bbde8718d4c710836bc93a1fb08c4cd"
+    },
+    "preflight_mini_1_fixture": {
+      "key": "preflight_mini_1_fixture",
+      "split": "preflight",
+      "profile": "mini",
+      "rep": 1,
+      "n": 30,
+      "seed": 20261140,
+      "condition": "fixture",
+      "sha256": "3a647c3cd2a9f931f8ff09a054584667ec5889c5697cc302ecee5e5c1c148e3b"
+    },
+    "reference_enrollment_1_legitimate": {
+      "key": "reference_enrollment_1_legitimate",
+      "split": "reference",
+      "profile": "enrollment",
+      "rep": 1,
+      "n": 723,
+      "seed": 20261149,
+      "condition": "legitimate",
+      "sha256": "e5afbb7ff0562c18fc5f7f652d6422a0cd91372a1717e8e0c98148c85bbb8f61"
+    },
+    "cal_daily_1_legitimate": {
+      "key": "cal_daily_1_legitimate",
+      "split": "cal",
+      "profile": "daily",
+      "rep": 1,
+      "n": 250,
+      "seed": 20261170,
+      "condition": "legitimate",
+      "sha256": "cb607c8413e8cbc9c8a17b0411ae58867092e589bdeee55d89d15b49245d4e1f"
+    },
+    "cal_daily_2_legitimate": {
+      "key": "cal_daily_2_legitimate",
+      "split": "cal",
+      "profile": "daily",
+      "rep": 2,
+      "n": 250,
+      "seed": 20261171,
+      "condition": "legitimate",
+      "sha256": "b14b65fe5ba518ca5cb4059ed2908de790e48ea8ed239858f9aa4f39a700fae2"
+    },
+    "cal_daily_3_legitimate": {
+      "key": "cal_daily_3_legitimate",
+      "split": "cal",
+      "profile": "daily",
+      "rep": 3,
+      "n": 250,
+      "seed": 20261172,
+      "condition": "legitimate",
+      "sha256": "9c7664a3c3d4d7926b4d31f710c33a43d1edf61a5ca0149355dbe53506ad253f"
+    },
+    "cal_daily_4_legitimate": {
+      "key": "cal_daily_4_legitimate",
+      "split": "cal",
+      "profile": "daily",
+      "rep": 4,
+      "n": 250,
+      "seed": 20261173,
+      "condition": "legitimate",
+      "sha256": "48284653d517d9b1e00682411dad39d7874e08a8334f1424dcbbb5241a343abb"
+    },
+    "test_daily_1_legitimate": {
+      "key": "test_daily_1_legitimate",
+      "split": "test",
+      "profile": "daily",
+      "rep": 1,
+      "n": 333,
+      "seed": 20261230,
+      "condition": "legitimate",
+      "sha256": "0ea9ec3eaf4919956afa8936f4415445f90074e884ce0979be7d3115a26164f9"
+    },
+    "test_daily_1_fixture": {
+      "key": "test_daily_1_fixture",
+      "split": "test",
+      "profile": "daily",
+      "rep": 1,
+      "n": 333,
+      "seed": 20261230,
+      "condition": "fixture",
+      "sha256": "a7e596219a5a96d1852b6a555a81052ec51bddad65952cf472eb971910713647"
+    },
+    "test_daily_2_legitimate": {
+      "key": "test_daily_2_legitimate",
+      "split": "test",
+      "profile": "daily",
+      "rep": 2,
+      "n": 333,
+      "seed": 20261231,
+      "condition": "legitimate",
+      "sha256": "e6526b11f07e4ad7c09a493f390dbbfaf3a69a42c21dc0a051b64bac882a3888"
+    },
+    "test_daily_2_fixture": {
+      "key": "test_daily_2_fixture",
+      "split": "test",
+      "profile": "daily",
+      "rep": 2,
+      "n": 333,
+      "seed": 20261231,
+      "condition": "fixture",
+      "sha256": "163532855a90de51cf18168d4b961007e1fceb400cfb93f87a12733a08e26555"
+    },
+    "test_daily_3_legitimate": {
+      "key": "test_daily_3_legitimate",
+      "split": "test",
+      "profile": "daily",
+      "rep": 3,
+      "n": 334,
+      "seed": 20261232,
+      "condition": "legitimate",
+      "sha256": "c5d3788257df8c937281c4be626d431d03519b75df7488ab2ba86b1089021fd2"
+    },
+    "test_daily_3_fixture": {
+      "key": "test_daily_3_fixture",
+      "split": "test",
+      "profile": "daily",
+      "rep": 3,
+      "n": 334,
+      "seed": 20261232,
+      "condition": "fixture",
+      "sha256": "da77d6d41473ef8c579e0a328c52e87fe16c4628774c3f5107b042b73f54d045"
+    },
+    "test_dense_retry_1_legitimate": {
+      "key": "test_dense_retry_1_legitimate",
+      "split": "test",
+      "profile": "dense_retry",
+      "rep": 1,
+      "n": 200,
+      "seed": 20261330,
+      "condition": "legitimate",
+      "sha256": "360880be675bdd0ffb0c8a81763727c3705f8371a077fc8a99e3b3ec594cb894"
+    },
+    "test_dense_retry_1_fixture": {
+      "key": "test_dense_retry_1_fixture",
+      "split": "test",
+      "profile": "dense_retry",
+      "rep": 1,
+      "n": 200,
+      "seed": 20261330,
+      "condition": "fixture",
+      "sha256": "d6875bee0b101d388a68213b25c8a6ff4427c4d8f3f7e8cdeda7730ccab95652"
+    },
+    "test_dense_retry_2_legitimate": {
+      "key": "test_dense_retry_2_legitimate",
+      "split": "test",
+      "profile": "dense_retry",
+      "rep": 2,
+      "n": 200,
+      "seed": 20261331,
+      "condition": "legitimate",
+      "sha256": "cc79e0e7c0ab8ae0a426aacfad14021556f5d85d4c54a427a17908fb4b609201"
+    },
+    "test_dense_retry_2_fixture": {
+      "key": "test_dense_retry_2_fixture",
+      "split": "test",
+      "profile": "dense_retry",
+      "rep": 2,
+      "n": 200,
+      "seed": 20261331,
+      "condition": "fixture",
+      "sha256": "aab1a31f9c9527d98b7626c59b69e44d49e8fa1661bb28f2323cfafdbdc286b7"
+    },
+    "test_dense_retry_3_legitimate": {
+      "key": "test_dense_retry_3_legitimate",
+      "split": "test",
+      "profile": "dense_retry",
+      "rep": 3,
+      "n": 200,
+      "seed": 20261332,
+      "condition": "legitimate",
+      "sha256": "f5776bc70c21853d0d748aa2a07ff556dd6727c5d61e890fe719f9093fdc1823"
+    },
+    "test_dense_retry_3_fixture": {
+      "key": "test_dense_retry_3_fixture",
+      "split": "test",
+      "profile": "dense_retry",
+      "rep": 3,
+      "n": 200,
+      "seed": 20261332,
+      "condition": "fixture",
+      "sha256": "63e594702115056658764a0e22a3049c064ce18ff055201fb5556c97eb16232b"
+    },
+    "test_single_reconnect_1_legitimate": {
+      "key": "test_single_reconnect_1_legitimate",
+      "split": "test",
+      "profile": "single_reconnect",
+      "rep": 1,
+      "n": 200,
+      "seed": 20261430,
+      "condition": "legitimate",
+      "sha256": "197e93fea04ad860bb89e8f8c873c56f8e9e7134261dc70ec80bebeeb6bda0e3"
+    },
+    "test_single_reconnect_1_fixture": {
+      "key": "test_single_reconnect_1_fixture",
+      "split": "test",
+      "profile": "single_reconnect",
+      "rep": 1,
+      "n": 200,
+      "seed": 20261430,
+      "condition": "fixture",
+      "sha256": "013a252b412d55ca9e2be60898006ddb930fdff64e0abd3e8493b13862b0eb72"
+    },
+    "test_single_reconnect_2_legitimate": {
+      "key": "test_single_reconnect_2_legitimate",
+      "split": "test",
+      "profile": "single_reconnect",
+      "rep": 2,
+      "n": 200,
+      "seed": 20261431,
+      "condition": "legitimate",
+      "sha256": "32e1e944e3c62ee1858cc6fe76cdbfe85ce613c9e1df5468dbe0b30d67d2893c"
+    },
+    "test_single_reconnect_2_fixture": {
+      "key": "test_single_reconnect_2_fixture",
+      "split": "test",
+      "profile": "single_reconnect",
+      "rep": 2,
+      "n": 200,
+      "seed": 20261431,
+      "condition": "fixture",
+      "sha256": "90487e68794ae09efb66fc8157662eb96d5e82e1e6187ed271265b5cdbf69927"
+    },
+    "test_single_reconnect_3_legitimate": {
+      "key": "test_single_reconnect_3_legitimate",
+      "split": "test",
+      "profile": "single_reconnect",
+      "rep": 3,
+      "n": 200,
+      "seed": 20261432,
+      "condition": "legitimate",
+      "sha256": "3385747af136434a54668e0017c5ff01c9b8b62982b7d0a5dc2bc7f64387a148"
+    },
+    "test_single_reconnect_3_fixture": {
+      "key": "test_single_reconnect_3_fixture",
+      "split": "test",
+      "profile": "single_reconnect",
+      "rep": 3,
+      "n": 200,
+      "seed": 20261432,
+      "condition": "fixture",
+      "sha256": "ae7481b1f0aee40d0c30227498d680abbad146fbdcebfddd89ac00be7989e07e"
+    },
+    "test_multi_reconnect_1_legitimate": {
+      "key": "test_multi_reconnect_1_legitimate",
+      "split": "test",
+      "profile": "multi_reconnect",
+      "rep": 1,
+      "n": 200,
+      "seed": 20261530,
+      "condition": "legitimate",
+      "sha256": "be6656ee3dadd23f9fdd6293f7a44c9b9b44719c65901c4e4064816ac9238fe8"
+    },
+    "test_multi_reconnect_1_fixture": {
+      "key": "test_multi_reconnect_1_fixture",
+      "split": "test",
+      "profile": "multi_reconnect",
+      "rep": 1,
+      "n": 200,
+      "seed": 20261530,
+      "condition": "fixture",
+      "sha256": "e7fc2fa715d08e191be1f6219da0e29385bbda9069c0d6c3d09cddf4db1ee2f2"
+    },
+    "test_multi_reconnect_2_legitimate": {
+      "key": "test_multi_reconnect_2_legitimate",
+      "split": "test",
+      "profile": "multi_reconnect",
+      "rep": 2,
+      "n": 200,
+      "seed": 20261531,
+      "condition": "legitimate",
+      "sha256": "29c6ce84a197972858c3cd5b58afb2aa1780861424d3d24778795694ac76f65d"
+    },
+    "test_multi_reconnect_2_fixture": {
+      "key": "test_multi_reconnect_2_fixture",
+      "split": "test",
+      "profile": "multi_reconnect",
+      "rep": 2,
+      "n": 200,
+      "seed": 20261531,
+      "condition": "fixture",
+      "sha256": "a13d04e761d3274454901b42495fe77e5da21e4e8d430a94c77b0dc5d4c4e430"
+    },
+    "test_multi_reconnect_3_legitimate": {
+      "key": "test_multi_reconnect_3_legitimate",
+      "split": "test",
+      "profile": "multi_reconnect",
+      "rep": 3,
+      "n": 200,
+      "seed": 20261532,
+      "condition": "legitimate",
+      "sha256": "683ede2f76ae0c8ba2d2a5b47d7f3f48a1b3ac77fcd00e271d496d581a53dd44"
+    },
+    "test_multi_reconnect_3_fixture": {
+      "key": "test_multi_reconnect_3_fixture",
+      "split": "test",
+      "profile": "multi_reconnect",
+      "rep": 3,
+      "n": 200,
+      "seed": 20261532,
+      "condition": "fixture",
+      "sha256": "0dcaaa286ad730457de4f745d3010d2632d976eeb628a92693c4261508cade43"
+    }
+  },
+  "limits": {
+    "start_p95_s": 0.25,
+    "close_gap_p95_s": 0.3,
+    "close_gap_pair_median_s": 0.25,
+    "request_bytes_tv": 0.035,
+    "response_segments_tv": 0.08,
+    "request_segments_tv": 0.08,
+    "response_bytes_tv": 0.035,
+    "close_mode_tv": 0.04,
+    "h_tv": 0.18,
+    "concurrency_tv": 0.2,
+    "span_median_gap_s": 0.85,
+    "hard_joint_overlap_min": 0.55,
+    "warm_samples_min": 4,
+    "packet_rate_relative_p50": 0.3,
+    "byte_rate_relative_p50": 0.3
+  },
+  "local_threshold": "Strictly exceed the fifth highest of 1000 independent daily connection maxima, ties retained.",
+  "rhythm": {
+    "window_s": 60,
+    "h_threshold": 4,
+    "safe_max_h": 9,
+    "safe_min_span_ns": 23549576246,
+    "fixed_origin": "28 November audit; historic calibration and 51 legitimate reconnects",
+    "matched_budget": "Same fixed safe envelope; strictly exceed max(4, fifth highest connection maximum of h outside the envelope) on the same 1000 v2 calibration connections.",
+    "time": "Original SYN timestamps of the last five handshakes confirmed by the POST frame and inside (t-60s,t]."
+  },
+  "model": "Frozen original CIC three-seed MLP plus CCNR-MS, p4 lambda .25, source raw scale and SYN abstention; v2 prior 7200 s reference.",
+  "fixtures": "Same private service and client. Successful, retry and controlled refusal events use single-use fixture tickets. Event identity comes from preregistered role plus server and client logs.",
+  "information": "The current POST is scored before its response. Read-only access, refusals and close are checked afterward. Background successful sessions are present on both sides.",
+  "exclusions": "Prespecified neutral setup connections remain in packet history; only their decisions are excluded from endpoint metrics. Retain every registered test group. A formal transport/label failure is recorded with planned/available counts; no score-based repeats or deletions.",
+  "fixture_tiers": {
+    "low": [
+      "daily",
+      "single_reconnect"
+    ],
+    "medium": [
+      "dense_retry",
+      "multi_reconnect"
+    ]
+  },
+  "primary": "Paired condition-specific connection counts; first POST alarm, connection ordinal and first time from each batch. Matched controls share an arrival schedule but are distinct connections; detector differences use identical actual connections.",
+  "decision": "Judge incremental value profile by profile on v2 calibration and the same held-out connections. Show gained/lost counts in both classes, all replicate signs, plus fixed source and historic rhythm as transfer benchmarks.",
+  "capture": "Per-batch fresh isolated Ethernet topology and service process; fresh private one-use tickets. Two-hour normal enrollment, separate calibration and held-out sessions. Complete unfiltered traffic on service veth.",
+  "pilot": "Original accepted 4096-row bank for the short pipeline smoke test only; official scores use the new 7200-second v2 bank. Use a second verification on the actual v2 bank before recurring test batches.",
+  "balance": "Match schedules without model feedback. Pilot is an engineering gate; formal imbalance is reported, not tuned."
+}

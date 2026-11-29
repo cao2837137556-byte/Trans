@@ -1,0 +1,56 @@
+{
+  "protocol": "f9b4fadd97e0198fdac8b7219fea66710db81ce4f2927386712c6fe4c277f82c",
+  "pilot": "e71d6333a388311dddfc5d0ad4fdc53da8435b8f5ce5e7933a4827efb42f5885",
+  "code": {
+    "protocol_v2.py": "876d3fa0b5f4331d97126436e11e7385dd3a889bbdd77dae8193855d072f385d",
+    "fixture_capture.py": "ca47eb93b7893047c077d73a586eb6e4dfe7582d8bdd3ec358c10785272ff3c9",
+    "batch_io.py": "f9a5a2a16f7ac8685c9fc44c5953c5f4ef9852c5ab6bebec31db3f5be267b032",
+    "wire_evidence.py": "b2a3b1dacf8b0dd163bd2fb7c7bd60cff838736b0b4c09a2c83a336545971bf9",
+    "evaluate_v2.py": "aefe61b1ce9664bab1128a1a17e1b055369acc1f0dda76b16c80e5e53b3c9a6c",
+    "pilot_chain.py": "1195a136f13aaf09330d587e162d454e98b18364891585907500fc6b7f2dc2d9",
+    "report_v2.py": "1946935b7f9284b51b21a7fcdb0f24cdb595f9e6f3bf6fb891d6489d7b5f2fce",
+    "archive_v2.py": "e012142f8faf8841f3c6fdc21c9da35babb695429a00f2583fe6981d6e26bc6d",
+    "run_v2.py": "8067c3d49b59a474871b12e01445dd0539e6068ad5432baac28636b6b8044494",
+    "progress_page.py": "5efaa7e59a15c6ba23fc38db66a9c536c443be2c85ba31db06cc40774fc974a0",
+    "REGISTRATION.md": "d27f526414bbbf13c7df5ebb71d22b99bb92d7f7644464494cc0f21ebb580163",
+    ".gitignore": "73102c06132e9d6b41b19cc87da2f2d10c7053ad657641a4edac1494d7a25bf3",
+    ".gitattributes": "d32ea75932cc5df1af7f3ed621151715e1ade3bba8c6c0fce14de23dda8b557f"
+  },
+  "reused": {
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_login_pilot_v1_20261121\\collect.py": "57227069f7fc21b6d2699ea3900eca6bf486c96b45ff024770a739fa27980c03",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_login_pilot_v1_20261121\\audit.py": "7eba4f33e2f668e21df815d1b502146899fcb44a2e75e4d2926dc978468499f5",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_login_pilot_v1_20261121\\feature_witness.py": "cf149af6d37892928a5ed848dd0e1c84b5f9954deb63f96c190094a903254288",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_login_formal_v1_20261121\\bank.py": "29062a30053bfc53869194b3a1b87d519fa0dbd9655a6648e4a5f075926deb77",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_login_formal_v1_20261121\\frozen_score.py": "9e4773ad3043a5d14b70b67fe54485c3c530e86190773e7fbe91cc7bf1fb51a0",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_ccnr_history60_v1_20261120\\history_common.py": "9cb12e5fc73ec058de588cb114ffd696835d1a97422c338a94ebeef991689ac1",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_ccnr_history60_v1_20261120\\history_stream.py": "2467cfe242288f24b1e0b602852cef98ecb3e37cd9dd6eb26803bd3a8cf8fa33",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\mainline_docs\\collab\\20261128_paper04_wsl_protocol_validity_route_decision_codex.md": "c31854e87ffe89f39d5fb2806f4140f1367f27f9d61dfd59a699353e66e05106",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\mainline_docs\\collab\\20261128_paper04_wsl_reconnect_mode_feasibility_codex.md": "1b5cac59e89caf4e959615067a38ba9eb4f45c86911ef95d9bb3826e5e43a007",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\data_external\\login_pilot\\formal_20261122_402788\\frozen_quick_check_assets\\head_27.npz": "738ded855e7c6d72a514579840025b3cc76fa3bf471a5c223b5c4faaf1d86669",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\data_external\\login_pilot\\formal_20261122_402788\\frozen_quick_check_assets\\head_127.npz": "07812cc598801b726bc5213e21278427aa62a0104121b7045dcb0c1b74f5aed5",
+    "D:\\study\\paper\\anomaly_detection\\paper04\\data_external\\login_pilot\\formal_20261122_402788\\frozen_quick_check_assets\\head_227.npz": "ebf23b94d605b6c823fa28dde66b629a851b33a49205c7b074852846582fe59d"
+  },
+  "source_thresholds": {
+    "heads": [
+      "27",
+      "127",
+      "227",
+      "ensemble"
+    ],
+    "p": 4,
+    "kernel": "g(s)=1-(1-s)^4",
+    "lambda_value": 0.25,
+    "cuts": [
+      -23.04324722290039,
+      -23.315204620361328,
+      -22.614715576171875,
+      -23.2497984568278
+    ],
+    "scales": [
+      118.95627975463867,
+      121.3746566772461,
+      122.36117172241211
+    ],
+    "guard": "SYN_AND_NOT_ACK_ALL_DEVICES"
+  }
+}

@@ -1,0 +1,30 @@
+measure,registered,measured,pass_check
+legitimate_start_abs_err_p95_s,0.25,0.0004648993999996741,True
+legitimate_close_abs_err_p95_s,0.25,0.00042187030000002674,True
+legitimate_gap_abs_err_p95_s,0.3,0.00018371979999994847,True
+legitimate_prior_business_present_and_absent,both,"[False, True]",True
+fixture_start_abs_err_p95_s,0.25,0.0005160069999999073,True
+fixture_close_abs_err_p95_s,0.25,0.0004576478499999313,True
+fixture_gap_abs_err_p95_s,0.3,0.0002459467999998854,True
+fixture_prior_business_present_and_absent,both,"[False, True]",True
+request_bytes_total_variation,0.035,0.0,True
+response_bytes_total_variation,0.035,0.0,True
+request_segments_total_variation,0.08,0.0,True
+response_segments_total_variation,0.08,0.0,True
+request_ip_lengths_total_variation,0.08,0.0,True
+response_ip_lengths_total_variation,0.08,0.0,True
+close_mode_total_variation,0.04,0.0,True
+h_total_variation,0.18,0.0,True
+concurrent_total_variation,0.2,0.0,True
+live_connections_total_variation,0.2,0.0,True
+participant_total_variation,0.2,0.0,True
+response_ip_lengths_accepted_vs_denied,0.08,0.0,True
+response_segments_accepted_vs_denied,0.08,0.0,True
+median_close_to_syn_gap_difference_s,0.25,2.6615000000007605e-05,True
+1s_packets_p50_relative_difference,0.3,0.0,True
+1s_bytes_p50_relative_difference,0.3,0.0,True
+10s_packets_p50_relative_difference,0.3,0.0,True
+10s_bytes_p50_relative_difference,0.3,0.0,True
+queries_in_five_handshake_overlap,4,"[26, 26]",True
+T5_median_abs_difference_s,0.85,3.69915000000276e-05,True
+joint_h_T5_concurrency_overlap,0.55,1.0,True

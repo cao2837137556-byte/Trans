@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "attempt": "attempt_02",
+  "criteria": "wire balance, alignment and frozen decision parity",
+  "failed": [],
+  "balance": "PILOT_BALANCE_attempt_02.csv",
+  "files": {
+    "pilot/preflight_mini_1_legitimate/attempt_02/SCORE_pilot.json": "e6c9e84608e7071cc9ce0fabe5ac4218d6677e0bd731b9baabb6aba533572e08",
+    "pilot/preflight_mini_1_legitimate/attempt_02/POST_EVIDENCE.jsonl": "ae6faebe61a9fa221baa0dc86bc89a928c9de6a16fb436456d54e38167f896c9",
+    "pilot/preflight_mini_1_legitimate/attempt_02/CAPTURE_DONE.json": "acbd0d714584bb3f73b791d8f9d23d15ccd162992d15310adfae9705189c4efb",
+    "pilot/preflight_mini_1_fixture/attempt_02/SCORE_pilot.json": "325c8b63b3963831df90b4eb4f2d99999b3783b9ab8326b1983c504fa9f90039",
+    "pilot/preflight_mini_1_fixture/attempt_02/POST_EVIDENCE.jsonl": "d176b7c055f38da35717e4b7f0c1b79eddaa51a1390a7411c6d56ae50d106efa",
+    "pilot/preflight_mini_1_fixture/attempt_02/CAPTURE_DONE.json": "1a443136c1b0271d766c0ca6e0714f2d95b5dfb9906b59f4b7c932e1bc07d362"
+  },
+  "measured": [
+    {
+      "batch": "preflight_mini_1_legitimate",
+      "connections": 30,
+      "scored_posts": 37,
+      "ms_source_alarms": 35,
+      "tempo_fixed_alarms": 26,
+      "instance": "3ed580fb"
+    },
+    {
+      "batch": "preflight_mini_1_fixture",
+      "connections": 30,
+      "scored_posts": 37,
+      "ms_source_alarms": 36,
+      "tempo_fixed_alarms": 26,
+      "instance": "027859f3"
+    }
+  ],
+  "first_attempt": "完整保留第一次小切片。第二个评分批次因临时目录被清理而中断；第二次采用固定 SHA 的运行目录，沿用同一配平条件。",
+  "first_receipt": "5a1052ce5123dd6499ef70d2e090958c33d00c7962f74092cba71b7480998d94",
+  "balance_sha256": "ca777a9e7933e411abb1b36fe2405f1cf3c278a711df54fbc567b0d9f76db765"
+}
