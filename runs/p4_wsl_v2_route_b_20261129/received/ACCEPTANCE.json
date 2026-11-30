@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "connections": 5600,
+  "post_queries": 7062,
+  "batches": {
+    "test_daily_1_legitimate": "e4097c527eaeb4bbf4fd47d1f48ad4d5830c1c3422d596e0aa6ee0c076a8bfb1",
+    "test_daily_1_fixture": "e1b8f1dc50e77acb1133ea4b4bbf48b535473a54cf2b5b1debdf94e581cf6bcc",
+    "test_daily_2_legitimate": "b156094ed3b48e04b42bba2ae80f55a07b7109304d997fc1e1d83821b1ea8c15",
+    "test_daily_2_fixture": "5f719ce06f3a3afcb9fb52538cf72d3edcc479b4e422c111a1b9fc511f14384d",
+    "test_daily_3_legitimate": "a54e47894bbf811def8643d4c809aad2dd80a9a02373bc7f1406e0fd2ecd6a41",
+    "test_daily_3_fixture": "325d547df25b53806f1ea3a9b504190b6ba021fd4ed77d0c0f93c277cb39c4b0",
+    "test_dense_retry_1_legitimate": "d9a8b9c996f79f93af3effd2d28bc98cfb8c90d5758a40a5691262aea5746769",
+    "test_dense_retry_1_fixture": "6bd8fd40115196bf82c2ab7170529fa1494928428c6227a3f4bc69ae4e448e7e",
+    "test_dense_retry_2_legitimate": "9469e5ef42c5f871dc2f6362d702d013c8cffa9302557fba2519b05cd5cb00c6",
+    "test_dense_retry_2_fixture": "91f17dc1e9af577bb5e29d1c741776bd81cd9b5bc930963d4de1a540702048a0",
+    "test_dense_retry_3_legitimate": "c94d9380e1f3fa628fbfc53988d4e9018ab328e830b239df5b0901aa9701f130",
+    "test_dense_retry_3_fixture": "42f9ac58b97cfe190e9669133b53607d28d55f16220ef7f99bb047653bfc1727",
+    "test_single_reconnect_1_legitimate": "7428b8dbe2deb0d96cce8a89eec4fe6e0983d75eac23943e349967349508f0ce",
+    "test_single_reconnect_1_fixture": "c6969ff6674e1ffda1ca3e0beb6b3624b3fb24693f8b7f9b33c8cd4aadedfcd0",
+    "test_single_reconnect_2_legitimate": "5937718f84ce13a5bea7194bc91b2ee9ecf482c99d5f5c9487475d2e71285e28",
+    "test_single_reconnect_2_fixture": "3374a27d6a2dfb5a4b87f43a8dc5ce71552cde612ab4fa302607c3f7491f7c40",
+    "test_single_reconnect_3_legitimate": "b1d77f45582c27db150624c925776ddd56e004ba90f40a81057cc037a6d128a1",
+    "test_single_reconnect_3_fixture": "91840692f21921b7d03c4edf2270559e530fbd13bc2178ba2594259067ed0cd6",
+    "test_multi_reconnect_1_legitimate": "ca713fc92353b180555294f433717644fafb1ac5de09055efb4056a2f6efd77b",
+    "test_multi_reconnect_1_fixture": "65a0671913e49fa157120eea1766f44bc7fd39bf975756080bfbfd00fd85bdfb",
+    "test_multi_reconnect_2_legitimate": "c6bb23bf5268058396f9c26c0494fc4fe336934179193721166cb4b7ef357452",
+    "test_multi_reconnect_2_fixture": "62fdf2d4d512b135900b525c077879d51c839e362cd9aa9ba5b7709e95e69c6c",
+    "test_multi_reconnect_3_legitimate": "4ddadc9e8b0f17e6753a8d983c1bc0b3467095559f00a1b9f5e2ad1c9eb614a1",
+    "test_multi_reconnect_3_fixture": "e5fe647c0c38e20644dc35ea4a836443f930115265087055800300f773a992f4"
+  },
+  "threshold": "654f865caaca0624d6f0eab12d851400054222975be501d8fe9040dad9aff5a1",
+  "formal_balance_all_pass": true,
+  "verdict": [
+    {
+      "profile": "daily",
+      "interpretation": "误报与检出存在取舍",
+      "additional_false": 9,
+      "additional_detected": 11,
+      "balance_failures": 0,
+      "T5_overlap_batches": 0
+    },
+    {
+      "profile": "dense_retry",
+      "interpretation": "误报与检出存在取舍",
+      "additional_false": -24,
+      "additional_detected": -25,
+      "balance_failures": 0,
+      "T5_overlap_batches": 3
+    },
+    {
+      "profile": "single_reconnect",
+      "interpretation": "误报与检出存在取舍",
+      "additional_false": 364,
+      "additional_detected": 363,
+      "balance_failures": 0,
+      "T5_overlap_batches": 3
+    },
+    {
+      "profile": "multi_reconnect",
+      "interpretation": "误报与检出存在取舍",
+      "additional_false": 2,
+      "additional_detected": 4,
+      "balance_failures": 0,
+      "T5_overlap_batches": 3
+    }
+  ],
+  "engineering_recovery": {
+    "interrupted_batch": "test_daily_1_fixture",
+    "planned_scored_connections": 333,
+    "client_log_closed_scored_connections": 333,
+    "qualified_connections_from_interrupted_file": 0,
+    "reason": "Progress-file atomic replace received EACCES. Final kernel drop/collection receipt unavailable.",
+    "retained_files": {
+      "CAPTURE_PROGRESS.json": "13e85094084d8bb3134f16b84eacde3619a1821b1a670ceb613f9fc2bfbf4012",
+      "CAPTURE_PROGRESS.json.313.tmp": "24c5377c17b8b37784e14e3059191b03aa29015b138bfa4d1c0bc444bcd3d96f",
+      "client0.jsonl": "ec73d11f07e04ef4069b3408c9d4ce640cb9e66e9010e1e89300a8f60c5c6124",
+      "client1.jsonl": "1f8ff5c3f9ede3f7462c677a2748588a1c413950a99b62e812df6efd3b48755d",
+      "client2.jsonl": "bf3e96de29ed8e1fe3e8d1a9cfd91ba16d253aefd6eb4f7bccd4f4c419aeed2d",
+      "collector.log": "e033712331a289116ef78ec196b207ce54533b08653461420a82a8532aad2041",
+      "DISPATCH.json": "7bdc3d5dccba26fdfea73470ca3314436f983adf50425009e9a0daf99474c046",
+      "login.pcap": "dfe0b78734b21020cb8412bec3c1e008935ff7d2e28f939875059e4d9ad15592",
+      "PLAN.json": "a7e596219a5a96d1852b6a555a81052ec51bddad65952cf472eb971910713647",
+      "server.jsonl": "c5bb84598ed97e31967659166c80ac0d4f77081106a9eb1401a84c2fd61d3a68"
+    },
+    "method_freeze": "c71ca05b8cf35e1aaeda7786f6b0f7c58ad4fdb52b2756a7a72d3ca9f29a3eca",
+    "threshold_freeze": "654f865caaca0624d6f0eab12d851400054222975be501d8fe9040dad9aff5a1",
+    "reuse": "Completed first legitimate side retained; same fixture schedule and seed replayed in fresh attempt_02 before any scoring. Pair is not simultaneous.",
+    "code": {
+      "capture_progress_repair.py": "da75c21e01e63255148fbb6988acc9695a79f556ecf9b0840619e8ea23b6c165",
+      "resume_formal_io.py": "2b941a6e558a7f246858fc8a3defea5672a659f823d6f148565d78b33094972a"
+    }
+  }
+}
