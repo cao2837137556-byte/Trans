@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "queries": 16,
+  "comparison": {
+    "max_abs_ensemble": 1.1389137572592745e-05,
+    "max_abs_all_heads": 1.234369421965198e-05,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "shapes": [
+    [
+      16,
+      98
+    ]
+  ],
+  "device": "cuda",
+  "torch_version": "2.5.1+cu124",
+  "seconds": 0.4875129,
+  "uid_order": "d587b6a537ce4ca67a5a6c0dc1aa3c4b1798225483ee81a90ed26bc169e478a9"
+}

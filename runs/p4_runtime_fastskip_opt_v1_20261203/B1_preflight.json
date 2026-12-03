@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "timing": {
+    "batches": 18,
+    "queries": 18,
+    "logical_batch": 1,
+    "p50_ms": 30.7721,
+    "p95_ms": 32.64405,
+    "batch_p50_ms": 30.7721,
+    "batch_p95_ms": 32.64405,
+    "qps": 32.43291746525218,
+    "total_s": 0.5549917,
+    "batch_ns": [
+      28938200,
+      29079500,
+      30567300,
+      30011500,
+      28850600,
+      29517800,
+      30286400,
+      31511800,
+      32385700,
+      33709100,
+      31940800,
+      31157300,
+      32037000,
+      32456100,
+      30668200,
+      30876000,
+      31210900,
+      29787500
+    ]
+  },
+  "vs_serial64": {
+    "max_abs_ensemble": 0.0,
+    "max_abs_all_heads": 0.0,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "vs_archive": {
+    "max_abs_ensemble": 1.969155860592764e-08,
+    "max_abs_all_heads": 1.9929977668198262e-08,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "support_max_abs_vs_serial64": 4.440892098500626e-16,
+  "compatible_count_mismatches": 0
+}

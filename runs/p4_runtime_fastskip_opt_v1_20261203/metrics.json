@@ -1,0 +1,6870 @@
+{
+  "status": "PARTIAL",
+  "pending": [
+    "ToN: exact per-query score/decision archives on HPC required"
+  ],
+  "generated_utc": "2026-12-03T02:49:04.772524+00:00",
+  "environment": {
+    "hardware": {
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+      "physical_cores": 14,
+      "logical_cores": 20,
+      "ram_bytes": 16962281472,
+      "os": "Microsoft Windows 11 家庭版 中文版",
+      "build": "26200",
+      "power_scheme": "电源方案 GUID: 85d583c5-cf2e-4197-80fd-3789a227a72c  (均衡模式)",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 552.12, 6144 MiB"
+    },
+    "original_hardware": {
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+      "cores": 14,
+      "logical": 20,
+      "ram": 16962281472
+    },
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 552.12, 6144 MiB",
+    "torch_cuda_setup": {
+      "stage": "ready",
+      "url": "https://download-r2.pytorch.org/whl/cu124/torch-2.5.1%2Bcu124-cp310-cp310-win_amd64.whl",
+      "sha256": "6f99d8459369cfd6661c2aee14787592fe50156a33faf9ef643ba04e42d6543f",
+      "wheel_verified": true
+    },
+    "gpu_probe": {
+      "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "capability": [
+        8,
+        6
+      ],
+      "torch": "2.5.1+cu124",
+      "runtime": "12.4",
+      "torch_path": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\__init__.py",
+      "driver_verified_by_cuda_matmul": true,
+      "wheel": {
+        "wheel_sha256": "6f99d8459369cfd6661c2aee14787592fe50156a33faf9ef643ba04e42d6543f",
+        "torch": "2.5.1+cu124",
+        "library": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124"
+      }
+    },
+    "temporary_cuda_cleanup": {
+      "source": "gpu_runtime.py",
+      "wheel_sha256": "6f99d8459369cfd6661c2aee14787592fe50156a33faf9ef643ba04e42d6543f",
+      "released_bytes": 3778134443,
+      "time": "2026-12-03T02:49:04.347067+00:00",
+      "rebuild": "python -B gpu_runtime.py"
+    },
+    "thread_configuration": "OpenBLAS 4; PyTorch intra-op 4 / inter-op 14",
+    "process_policy": "One timing process at a time; CUDA setup transfer suspended during formal CPU timings.",
+    "rss": "Windows peak working set since child process startup. Includes runtime, loading and warmup; process_info captured before returning results."
+  },
+  "inputs": {
+    "reference": {
+      "sha256": "df2f9be1366da54e8df41dddb409b95e9a72794c241d0e25d52f15c7b76c5942",
+      "bytes": 2169
+    },
+    "reference_and_cohort": {
+      "capture_batch": "rate03_batch2",
+      "batch_acceptance": {
+        "sha256": "99b29d5ddc98f3cc0f56b8e24661eddbc8f8bc7f1eb57f82d2cd012760504a0b",
+        "bytes": 3473
+      },
+      "accepted_capture": {
+        "sha256": "b6b8d14e85021d441973f7731ed9820603fb888a336cc57e61b8990896b60e37",
+        "bytes": 10057
+      },
+      "accepted_manifest": {
+        "sha256": "f85ef59895dad9036f0ce16dd24c1721d3d36a024c73805769f2723bd35bad18",
+        "bytes": 33461
+      },
+      "registration": {
+        "sha256": "b0a3023ddbb9be7ece0e155a805a62dfbac773c66dccbaa1ae5933a1ec38863e",
+        "bytes": 39563
+      },
+      "data_files": {
+        "SCORES.npz": {
+          "sha256": "de616a30c3b1ef5e9e0e7845f48078e7dcb14c00e766c138de84ae5516342067",
+          "bytes": 8026
+        },
+        "QUALIFIED_ROSTER.json": {
+          "sha256": "2ccc732798f9f0892ed5a7329923a436ab2f2fa83089104b75555603d5f569fe",
+          "bytes": 3667
+        },
+        "holdout/login.pcap": {
+          "sha256": "bfcaa9f45a95ca31da60ea8a7277af870a0b243497abf27534cf2f33da130ac4",
+          "bytes": 64766
+        },
+        "holdout/CAPTURE.json": {
+          "sha256": "7b2d264043496306891d1286bd305b4c63b05bba5904bba2811c17c3db531b2d",
+          "bytes": 1496
+        },
+        "holdout/PACKET_ACCEPTANCE.json": {
+          "sha256": "14852be19c61a13c63e020d2a0701321f995f9d85688b84f7e154e83adcfb023",
+          "bytes": 1764
+        }
+      },
+      "reference": {
+        "sha256": "eadde74883e54af220bbd4b9037078b300dc5116e2015180e687475377c40977",
+        "bytes": 11393973
+      },
+      "thresholds": {
+        "sha256": "d49dddb3242b8242db98e1a6c8605f968ff65d85a3fd95a71a74968ff405a425",
+        "bytes": 1937
+      },
+      "history_source": {
+        "history_common.py": {
+          "sha256": "9cb12e5fc73ec058de588cb114ffd696835d1a97422c338a94ebeef991689ac1",
+          "bytes": 2240
+        },
+        "history_stream.py": {
+          "sha256": "2467cfe242288f24b1e0b602852cef98ecb3e37cd9dd6eb26803bd3a8cf8fa33",
+          "bytes": 10155
+        }
+      },
+      "history_package": {
+        "sha256": "33a7608bc9ab51e47b3a290abef0164fb56e5e9d0266b74d7e412f88436e3cdb",
+        "bytes": 1710
+      },
+      "sample": "first 21 eligible POSTs in the registered first capture, sorted in original frame order",
+      "warmup": 3,
+      "timed_queries": 18
+    },
+    "hardware_and_prior_performance": {
+      "status": "PASS",
+      "hardware": {
+        "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+        "cores": 14,
+        "logical": 20,
+        "ram": 16962281472
+      },
+      "source": {
+        "sha256": "b6b8d14e85021d441973f7731ed9820603fb888a336cc57e61b8990896b60e37",
+        "bytes": 10057
+      },
+      "pinned_inputs": {
+        "sha256": "df2f9be1366da54e8df41dddb409b95e9a72794c241d0e25d52f15c7b76c5942",
+        "bytes": 2169
+      },
+      "benchmark_source": {
+        "sha256": "8d951809f20630814a97fac9f9b3a93f726f0693cbd790c183d755822541bf02",
+        "bytes": 15645
+      },
+      "result": {
+        "sha256": "175ed7f41fc341abcf8422e462b628c66a602ef8678c4b5c1a3231aaa583d73a",
+        "bytes": 1605
+      },
+      "timing": "sequential queries per second = timed query count / sum of measured durations",
+      "quantiles": "linear interpolation",
+      "verdict_check": {
+        "queries_per_worker": 21,
+        "timed_queries": 18,
+        "three_seed_heads_and_ensemble": true,
+        "all_four_arms": true,
+        "decision_mismatches": 0,
+        "full_max_abs_score_diff": 5.7220458984375e-06,
+        "match_support_max_abs_diff": 0.0
+      },
+      "raw_stage_records": {
+        "MATCH.json": {
+          "sha256": "4c2f2abf0814d34b4ce041ab0f337eeed6f2d64090a473ea30d24947f87d518d",
+          "bytes": 1734
+        },
+        "FULL.json": {
+          "sha256": "cf071ca67a07a28ab46c4a577f549868aada50e4cc43c72f6a9197968f571ba1",
+          "bytes": 3134
+        }
+      }
+    },
+    "original_table12_performance": {
+      "B": {
+        "path": "matching_only",
+        "unit": "query",
+        "pid": 27776,
+        "warmup": 3,
+        "queries": 18,
+        "logical_batch": 1,
+        "encoder_physical_batch": 0,
+        "reference_rows": 4096,
+        "reference_components": 393,
+        "p50_ms": 49.1974,
+        "p95_ms": 52.62047,
+        "per_second": 20.220247927199917,
+        "peak_rss_bytes": 101294080,
+        "peak_rss_mib": 96.6015625,
+        "latency_ns": [
+          47821500,
+          49120000,
+          47925100,
+          52526900,
+          49572400,
+          53150700,
+          51196500,
+          50873700,
+          48593200,
+          47539200,
+          47933100,
+          46876400,
+          48789000,
+          49274800,
+          48491800,
+          50725000,
+          50005900,
+          49781600
+        ],
+        "timed_total_ms": 890.1968,
+        "timing_start": "Precomputed single query and reference arrays resident, immediately before existing bank.match",
+        "timing_stop": "Matching returns 3D, R2 diagnostic and multiscale support and component counts",
+        "pcap_preprocessing": "No PCAP read, parsing or encoder in this worker's timed path. Reference normalization is part of bank.match.",
+        "threadpool_info": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          }
+        ],
+        "torch_intraop_threads": null,
+        "torch_interop_threads": null,
+        "verified_queries": 21,
+        "support_max_abs_diff_from_full": 0.0,
+        "verdict_mismatches": 0,
+        "uid_order": "821f544951dabb8434f04274b81d23282225c7f423a9ef7c17b516a31ab34c74"
+      },
+      "C": {
+        "path": "frozen_netFound_full",
+        "unit": "query",
+        "pid": 7704,
+        "warmup": 3,
+        "queries": 18,
+        "logical_batch": 1,
+        "encoder_physical_batch": 16,
+        "reference_rows": 4096,
+        "reference_components": 393,
+        "p50_ms": 1024.6083,
+        "p95_ms": 1087.932105,
+        "per_second": 0.9779437394182413,
+        "peak_rss_bytes": 1498292224,
+        "peak_rss_mib": 1428.8828125,
+        "latency_ns": [
+          1051304800,
+          1026319000,
+          1083220500,
+          1058668700,
+          1054575700,
+          1046214100,
+          1114631200,
+          1005028200,
+          1027296100,
+          1003058800,
+          974758300,
+          955560000,
+          1018323800,
+          989108300,
+          1077589000,
+          1022897600,
+          953092800,
+          944319900
+        ],
+        "timed_total_ms": 18405.9668,
+        "timing_start": "After previous selected POST, before advancing the PCAP record iterator to the current POST",
+        "timing_stop": "Four decisions ready after causal state, netFound, 790-D heads, reference matching and thresholds",
+        "pcap_preprocessing": "tshark field extraction, TCP stream and HTTP POST parsing, UID selection and model load outside timer. Sequential record reads and causal state updates inside timer.",
+        "threadpool_info": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "version": "0.3.28",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "vcomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "version": null
+          }
+        ],
+        "torch_intraop_threads": 4,
+        "torch_interop_threads": 14,
+        "verified_queries": 21,
+        "matched_score_max_abs_error": 5.7220458984375e-06,
+        "verdict_mismatches": 0,
+        "uid_order": "821f544951dabb8434f04274b81d23282225c7f423a9ef7c17b516a31ab34c74"
+      }
+    }
+  },
+  "A": {
+    "cut": -23.2497984568278,
+    "max_deduction": 30.224342346191406,
+    "groups": {
+      "CIC_DEV.normal.q": {
+        "n": 96041,
+        "low": 95942,
+        "high": 0,
+        "band": 99,
+        "low_rate": 0.9989691902416676,
+        "high_rate": 0.0,
+        "trigger_rate": 0.0010308097583323788,
+        "full_alarms": 0,
+        "fast_alarms": 0,
+        "raw_alarms": 99,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 30.224342346191413,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 99,
+        "uid_order": "9c3d28c15aebe88e73c223799e3f234e9fca1bf7904ba0abeff06d045b8e1b9c",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 46,
+        "band_non_SYN_with_any_legal_reference": 99,
+        "band_non_SYN_with_two_legal_components": 99,
+        "b2_p50_x_trigger_ms": 0.015193929675867598
+      },
+      "CIC_DEV.flood.q": {
+        "n": 79056,
+        "low": 0,
+        "high": 78390,
+        "band": 666,
+        "low_rate": 0.0,
+        "high_rate": 0.9915755919854281,
+        "trigger_rate": 0.008424408014571949,
+        "full_alarms": 79052,
+        "fast_alarms": 79052,
+        "raw_alarms": 79056,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 26.11802378395881,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 561,
+        "uid_order": "0c06a8542889d0bb4e4f90adc2ee503d61a91b66ef128011efbbbe2b88c8402c",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 14376,
+        "band_non_SYN_with_any_legal_reference": 561,
+        "band_non_SYN_with_two_legal_components": 561,
+        "b2_p50_x_trigger_ms": 0.12417408925318763
+      },
+      "UNSW_DEV.normal.q": {
+        "n": 74444,
+        "low": 34323,
+        "high": 25,
+        "band": 40096,
+        "low_rate": 0.46105797646553115,
+        "high_rate": 0.0003358229004352265,
+        "trigger_rate": 0.5386062006340336,
+        "full_alarms": 228,
+        "fast_alarms": 228,
+        "raw_alarms": 40121,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 30.224342346191413,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 40068,
+        "uid_order": "b8f752d0f604af159914eb5804dbf5c581df138679f5b36e584215d8f5af1e75",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 1567,
+        "band_non_SYN_with_any_legal_reference": 40068,
+        "band_non_SYN_with_two_legal_components": 40068,
+        "b2_p50_x_trigger_ms": 7.9389476761055295
+      },
+      "UNSW_DEV.flood.q": {
+        "n": 72553,
+        "low": 10,
+        "high": 64851,
+        "band": 7692,
+        "low_rate": 0.00013783027579838188,
+        "high_rate": 0.8938431215800863,
+        "trigger_rate": 0.10601904814411534,
+        "full_alarms": 72543,
+        "fast_alarms": 72543,
+        "raw_alarms": 72543,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 0.0,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 0,
+        "uid_order": "74152dbb0cd22e82e3189713fea1ccd2d1e72eec69155d40937db55d3c12ea33",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 72553,
+        "band_non_SYN_with_any_legal_reference": 0,
+        "band_non_SYN_with_two_legal_components": 0,
+        "b2_p50_x_trigger_ms": 1.5626995658346312
+      },
+      "EDGE.normal.q": {
+        "n": 20000,
+        "low": 3301,
+        "high": 0,
+        "band": 16699,
+        "low_rate": 0.16505,
+        "high_rate": 0.0,
+        "trigger_rate": 0.83495,
+        "full_alarms": 18,
+        "fast_alarms": 18,
+        "raw_alarms": 16699,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 30.224342346191413,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 16699,
+        "uid_order": "4662a76084fa2b52491dd5e3261cee752cb54dc0a277e6cf5d655881155b4d74",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 1228,
+        "band_non_SYN_with_any_legal_reference": 16699,
+        "band_non_SYN_with_two_legal_components": 16699,
+        "b2_p50_x_trigger_ms": 12.30699601
+      },
+      "EDGE.HTTP.q": {
+        "n": 20000,
+        "low": 34,
+        "high": 5297,
+        "band": 14669,
+        "low_rate": 0.0017,
+        "high_rate": 0.26485,
+        "trigger_rate": 0.73345,
+        "full_alarms": 19965,
+        "fast_alarms": 19965,
+        "raw_alarms": 19966,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 19.575334158086527,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 9601,
+        "uid_order": "d683b80ca3bb57d5fb5cec8bf6a89c3b9d2fe7e370776675e4d0a93ed2ddb7d9",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 8092,
+        "band_non_SYN_with_any_legal_reference": 9601,
+        "band_non_SYN_with_two_legal_components": 9601,
+        "b2_p50_x_trigger_ms": 10.810906310000002
+      },
+      "EDGE.UDP.q": {
+        "n": 20000,
+        "low": 268,
+        "high": 0,
+        "band": 19732,
+        "low_rate": 0.0134,
+        "high_rate": 0.0,
+        "trigger_rate": 0.9866,
+        "full_alarms": 19732,
+        "fast_alarms": 19732,
+        "raw_alarms": 19732,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 0.0,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 19732,
+        "uid_order": "e2bea5eeb89ce1e316f1930989353d58546f9c95c40cc3adca7153ad384b6078",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 0,
+        "band_non_SYN_with_any_legal_reference": 19732,
+        "band_non_SYN_with_two_legal_components": 19732,
+        "b2_p50_x_trigger_ms": 14.542286680000002
+      },
+      "EDGE.password.POST": {
+        "n": 23608,
+        "low": 2,
+        "high": 14463,
+        "band": 9143,
+        "low_rate": 8.471704506946798e-05,
+        "high_rate": 0.6126313114198577,
+        "trigger_rate": 0.3872839715350729,
+        "full_alarms": 23590,
+        "fast_alarms": 23590,
+        "raw_alarms": 23606,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 28.41541143704759,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 9143,
+        "uid_order": "a32a9fa35e6d6080ce0386393ed3bada2d6ef8e17aeb1955621baf8d648467a2",
+        "bank": "P4_UNIFIED_HIST_K8192_V1",
+        "SYN": 0,
+        "band_non_SYN_with_any_legal_reference": 9143,
+        "band_non_SYN_with_two_legal_components": 9143,
+        "b2_p50_x_trigger_ms": 5.708488283632668
+      },
+      "DAD.normal.mon": {
+        "n": 8448,
+        "low": 3331,
+        "high": 0,
+        "band": 5117,
+        "low_rate": 0.39429450757575757,
+        "high_rate": 0.0,
+        "trigger_rate": 0.6057054924242424,
+        "full_alarms": 0,
+        "fast_alarms": 0,
+        "raw_alarms": 5117,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 30.22434234619141,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 5117,
+        "uid_order": "67fb0c76febd68a7acb920defc0e479f10192ebe9901aa7e761785e9de24ea1b",
+        "bank": "DAD_Monday_7200s",
+        "SYN": 0,
+        "b2_p50_x_trigger_ms": 8.927977817234849
+      },
+      "DAD.normal.sun": {
+        "n": 9325,
+        "low": 3634,
+        "high": 0,
+        "band": 5691,
+        "low_rate": 0.38970509383378016,
+        "high_rate": 0.0,
+        "trigger_rate": 0.6102949061662198,
+        "full_alarms": 0,
+        "fast_alarms": 0,
+        "raw_alarms": 5691,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 30.22434234619141,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 5691,
+        "uid_order": "a868a3bb1949e56f3a3a90b65c77360860b1757ea4ec6cb1f3c287a23d22c109",
+        "bank": "DAD_Monday_7200s",
+        "SYN": 16,
+        "b2_p50_x_trigger_ms": 8.995624857908847
+      },
+      "DAD.normal.all": {
+        "n": 17773,
+        "low": 6965,
+        "high": 0,
+        "band": 10808,
+        "low_rate": 0.3918865695155573,
+        "high_rate": 0.0,
+        "trigger_rate": 0.6081134304844427,
+        "full_alarms": 0,
+        "fast_alarms": 0,
+        "raw_alarms": 10808,
+        "disagreements": 0,
+        "max_evaluated_score_error": 0.0,
+        "max_raw_proxy_error": 30.22434234619141,
+        "score_for_skipped": "decision only; RAW proxy error reported separately",
+        "band_after_SYN_abstention": 10808,
+        "uid_order": "67d1d26e7cf1cc35e8e8d5e0e52f2fc04e0ec1ba16693ca4bb8c7a7046330d9b",
+        "bank": "DAD_Monday_7200s",
+        "SYN": 16,
+        "b2_p50_x_trigger_ms": 8.963470342654588
+      }
+    },
+    "inputs": {
+      "CIC_DEV_PAIRED_00.csv.gz": "7333b4f54bbda69bbbc281bedbfed1289ca90914290b70759c96b71702bf7352",
+      "CIC_DEV_PAIRED_01.csv.gz": "3eb56576383ccaf1528839fb5e606328cf8bee2647c99e830f4fe75e6e6c6a27",
+      "CIC_DEV_PAIRED_02.csv.gz": "81111c7ffff83f32c6b8286fa0b7029fc9f3e86c428b046e444471ff50955355",
+      "CIC_DEV_PAIRED_03.csv.gz": "8eb9e78695c4486b609f978abdb5ba5b1987eb432daa453ccd62a2a2f6269b05",
+      "CIC_DEV_PAIRED_04.csv.gz": "3f15354f0ee36f0b21ca99a2d1b89ba6b9942b2209650326d57b0de9d323d090",
+      "CIC_DEV_PAIRED_05.csv.gz": "f80546f5ce170e2f27f17070771d60e66ff2290ea4d50c174e3049a9081c5baf",
+      "CIC_DEV_PAIRED_06.csv.gz": "aa9434f58b8352888c71149636a423b1f77d1c160ed55d7c3a56916595640d26",
+      "CIC_DEV_PAIRED_07.csv.gz": "46c4a447f674f1a658cdc71d1f765250850b1a0f0fb9172c34eb4981479fc300",
+      "UNSW_DEV_PAIRED_00.csv.gz": "b77cf0112f3aff0ee18f64ca45fecee16e2236e7708de5376aff59ac2c6fd885",
+      "UNSW_DEV_PAIRED_01.csv.gz": "644b6bb8a1eb567430ff9579ef2f745fcd4ac64feeffb529e82208b7c50aefa1",
+      "UNSW_DEV_PAIRED_02.csv.gz": "f111d108779aac6bd9948560dfc9ae59b1d71c144d40ed62eccf6b2ea0321bca",
+      "UNSW_DEV_PAIRED_03.csv.gz": "3a64eb9fe0ea1cb0e2ce8e404a3d2b9716b8e88d2405a0ecf45da9b458809ff9",
+      "UNSW_DEV_PAIRED_04.csv.gz": "9dec0de588d030817e6bbc8c13e9fab78510c5cbdff2d8694d5c5eacac873d8e",
+      "UNSW_DEV_PAIRED_05.csv.gz": "2f7712186bfcff4fb75218dde28b07e140857bb7d483ada2e01f10b3aed7e29d",
+      "EDGE_PAIRED_00.csv.gz": "c10b6d559cfee4b6def4e92c66e091d01e3ba3b9930c7da88db120f5e439b6d0",
+      "EDGE_PAIRED_01.csv.gz": "d49c3ec1fbf9f5ce8052705cfaa4c8c7a27c7338889daa32731aee77a6382f9b",
+      "EDGE_PAIRED_02.csv.gz": "a414c873d6807f89a00bf63d064c5d2d93099243d69d63c3ca065ad75227fb4d",
+      "EDGE_PASSWORD_PAIRED_00.csv.gz": "3001a92346a93a6fb351d2c920227a8f8f58c7b219ee17f7460c2f0e63f276cd",
+      "DAD.NORMAL_DECISIONS.npz": "f2c4b76e2b5baa9baa657686e472ea72b641e9073f27c6d96e15e1458dc576a2"
+    },
+    "basebank_supplement": null,
+    "expected_ton_query_denominators": {
+      "TON.normal.all.q": 36230,
+      "TON.152.normal.q": 35643,
+      "TON.152.password.q": 43064,
+      "TON.152.payload.q": 7805,
+      "TON.190.normal.q": 71,
+      "TON.190.password.q": 172669,
+      "TON.190.payload.q": 35995,
+      "TON.195.normal.q": 516,
+      "TON.195.password.q": 105987,
+      "TON.195.payload.q": 18287
+    },
+    "ton_pins": null,
+    "decision": "M=RAW-tau; M<=0 normal, M>cap alarm, 0<M<=cap threshold the full matched MS score. Strict source score > cut.",
+    "trigger_rate": "margin-only fraction; counts remaining after SYN abstention provided separately; component availability can restrict actual distance evaluations.",
+    "work_estimate": "B2 pooled matching P50 on 4096 TCP rows times the group's margin-only trigger fraction. This is a standardized projection, not measured mean end-to-end latency.",
+    "scores": "No continuous score is returned for skipped rows. max_raw_proxy_error measures the separate RAW-as-score convention."
+  },
+  "B": {
+    "results": {
+      "B0": {
+        "method": "B0",
+        "original18": {
+          "timing": {
+            "batches": 18,
+            "queries": 18,
+            "logical_batch": 1,
+            "p50_ms": 48.78465,
+            "p95_ms": 54.780429999999996,
+            "batch_p50_ms": 48.78465,
+            "batch_p95_ms": 54.780429999999996,
+            "qps": 20.115934837781747,
+            "total_s": 0.894813,
+            "batch_ns": [
+              58372700,
+              54146500,
+              52179300,
+              52813500,
+              49360100,
+              47945700,
+              47533600,
+              49806100,
+              48614400,
+              48954900,
+              47311700,
+              48117700,
+              49293800,
+              48347300,
+              46445700,
+              48052300,
+              48960700,
+              48557000
+            ]
+          },
+          "rss_peak_mib_at_end": 96.71875,
+          "vs_serial64": {
+            "max_abs_ensemble": 0.0,
+            "max_abs_all_heads": 0.0,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          },
+          "vs_archive": {
+            "max_abs_ensemble": 1.969155860592764e-08,
+            "max_abs_all_heads": 1.9929977668198262e-08,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          },
+          "support_max_abs_vs_serial64": 0.0,
+          "compatible_count_mismatches": 0
+        },
+        "timing": {
+          "batches": 384,
+          "queries": 384,
+          "logical_batch": 1,
+          "p50_ms": 50.25925,
+          "p95_ms": 64.94079499999995,
+          "batch_p50_ms": 50.25925,
+          "batch_p95_ms": 64.94079499999995,
+          "qps": 19.05717164396483,
+          "total_s": 20.1498946,
+          "batch_ns": [
+            49018300,
+            48190200,
+            51913000,
+            56961200,
+            58761800,
+            54167400,
+            47749200,
+            47846200,
+            47807100,
+            48101000,
+            48795800,
+            50624700,
+            48843100,
+            49663500,
+            48840100,
+            49702100,
+            51075400,
+            49173200,
+            49618500,
+            48754500,
+            49136700,
+            47744700,
+            50643200,
+            49646100,
+            49131300,
+            50871100,
+            47115000,
+            49513100,
+            50600200,
+            49257800,
+            51335200,
+            65225000,
+            59128600,
+            49700200,
+            49994100,
+            51560100,
+            49393500,
+            49175500,
+            49334900,
+            51305100,
+            49173100,
+            47927600,
+            49774900,
+            48665000,
+            48896800,
+            48355100,
+            51680900,
+            48125700,
+            48824400,
+            50667600,
+            49490400,
+            48214100,
+            49054200,
+            49759600,
+            47858900,
+            50504100,
+            49755400,
+            50442200,
+            49188200,
+            49483600,
+            51971000,
+            47466100,
+            54977200,
+            48753600,
+            49325400,
+            51475500,
+            58554900,
+            53496100,
+            68932800,
+            59827500,
+            62215100,
+            57123100,
+            49341100,
+            53569800,
+            56227100,
+            53750400,
+            53158700,
+            58573600,
+            51081000,
+            55283100,
+            56653800,
+            57381400,
+            65155100,
+            53778800,
+            48801600,
+            51335800,
+            50413800,
+            48863600,
+            48493300,
+            48191400,
+            70556100,
+            63136800,
+            57372300,
+            50447500,
+            52517700,
+            52239200,
+            48943700,
+            48300900,
+            48723300,
+            50112900,
+            50334000,
+            50503700,
+            48827700,
+            49988300,
+            55287400,
+            60792100,
+            56060800,
+            49377400,
+            60914400,
+            55058900,
+            47927400,
+            48043800,
+            49870900,
+            50150200,
+            53981000,
+            49170300,
+            50743700,
+            48702600,
+            48544600,
+            56743500,
+            51764000,
+            52966600,
+            47426800,
+            48388100,
+            47515300,
+            48193600,
+            48179900,
+            50087900,
+            48568300,
+            51237700,
+            52597000,
+            48577700,
+            50147700,
+            52005000,
+            52857400,
+            49476500,
+            48209800,
+            63726400,
+            73727800,
+            54185800,
+            52411200,
+            65425400,
+            59692900,
+            49350600,
+            62774900,
+            70767400,
+            56389200,
+            51779500,
+            56059500,
+            50059200,
+            77861000,
+            53025300,
+            51349500,
+            49441800,
+            49057200,
+            51263500,
+            49713800,
+            53137600,
+            52889500,
+            50147600,
+            50151900,
+            51626000,
+            48676500,
+            50644800,
+            50020700,
+            48389600,
+            53290200,
+            54681200,
+            48998800,
+            49482900,
+            48705200,
+            47527100,
+            49093400,
+            55719100,
+            48539400,
+            48336200,
+            50288800,
+            46915500,
+            47202100,
+            48066800,
+            48587100,
+            58391900,
+            59039100,
+            51008100,
+            51867400,
+            48349900,
+            48936000,
+            49696100,
+            48672800,
+            47588700,
+            49000600,
+            48756400,
+            56655900,
+            48888400,
+            46771700,
+            46945700,
+            48399600,
+            49975600,
+            48250800,
+            48053100,
+            47000700,
+            47987600,
+            60826800,
+            58407000,
+            49816500,
+            48363700,
+            48976300,
+            47873000,
+            49271900,
+            47541400,
+            48157900,
+            49412300,
+            47074000,
+            47412000,
+            48822500,
+            48174100,
+            47812000,
+            48565600,
+            48666400,
+            50595000,
+            48195000,
+            48724600,
+            50253500,
+            52650600,
+            48375800,
+            48697400,
+            50122400,
+            77376800,
+            49020400,
+            49196100,
+            65725600,
+            85280600,
+            48181600,
+            62499100,
+            75432800,
+            50997400,
+            50477800,
+            50188200,
+            51489100,
+            51536800,
+            53479100,
+            54624500,
+            60507600,
+            59855600,
+            50576300,
+            48564300,
+            49085900,
+            49735000,
+            50130400,
+            50236400,
+            55264100,
+            63564700,
+            49746900,
+            49458600,
+            49348500,
+            52580400,
+            51308200,
+            49022400,
+            53501800,
+            55881200,
+            49737300,
+            53812800,
+            51638800,
+            50422500,
+            46295100,
+            53565000,
+            47109400,
+            69021000,
+            59168500,
+            52154400,
+            58625900,
+            50547500,
+            56366700,
+            48545100,
+            54229800,
+            57490100,
+            65444700,
+            59007000,
+            55932500,
+            51475200,
+            73061000,
+            52813700,
+            58857400,
+            49689500,
+            54616900,
+            50991300,
+            46979900,
+            48203200,
+            51804800,
+            48497100,
+            60066900,
+            52834200,
+            67862500,
+            60953600,
+            72008400,
+            62323000,
+            57459900,
+            49010800,
+            51595700,
+            50153800,
+            51363700,
+            52345500,
+            49459000,
+            52421000,
+            50469100,
+            47549900,
+            52134700,
+            50010800,
+            61600600,
+            49786100,
+            49167600,
+            51115600,
+            49211400,
+            57292600,
+            51083100,
+            49854600,
+            48122500,
+            48186300,
+            49344000,
+            51917300,
+            56095600,
+            57542600,
+            48274000,
+            51995300,
+            49438100,
+            50088900,
+            51191100,
+            50233500,
+            48203100,
+            49601900,
+            47828400,
+            51796100,
+            55154900,
+            50020800,
+            50880400,
+            53964500,
+            48728400,
+            46597000,
+            48147200,
+            50265000,
+            49812200,
+            50927500,
+            50514100,
+            53349000,
+            58874200,
+            56347600,
+            47799700,
+            51124200,
+            49855800,
+            50061000,
+            61671500,
+            76624300,
+            67190100,
+            51339200,
+            58276500,
+            48662100,
+            48762100,
+            48347800,
+            51753400,
+            48031000,
+            53519600,
+            49523500,
+            50537100,
+            59741200,
+            74385400,
+            55807300,
+            48044900,
+            57475700,
+            49364700,
+            55393400,
+            51825800,
+            51642400,
+            52360800,
+            49298000,
+            53842400,
+            53034400,
+            47820100,
+            53026800,
+            48074200,
+            56540900,
+            48916500,
+            59460000,
+            57335100,
+            51664500
+          ]
+        },
+        "rounds": [
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 49.8229,
+            "p95_ms": 60.871595,
+            "batch_p50_ms": 49.8229,
+            "batch_p95_ms": 60.871595,
+            "qps": 19.354858708397355,
+            "total_s": 6.6133265,
+            "batch_ns": [
+              49018300,
+              48190200,
+              51913000,
+              56961200,
+              58761800,
+              54167400,
+              47749200,
+              47846200,
+              47807100,
+              48101000,
+              48795800,
+              50624700,
+              48843100,
+              49663500,
+              48840100,
+              49702100,
+              51075400,
+              49173200,
+              49618500,
+              48754500,
+              49136700,
+              47744700,
+              50643200,
+              49646100,
+              49131300,
+              50871100,
+              47115000,
+              49513100,
+              50600200,
+              49257800,
+              51335200,
+              65225000,
+              59128600,
+              49700200,
+              49994100,
+              51560100,
+              49393500,
+              49175500,
+              49334900,
+              51305100,
+              49173100,
+              47927600,
+              49774900,
+              48665000,
+              48896800,
+              48355100,
+              51680900,
+              48125700,
+              48824400,
+              50667600,
+              49490400,
+              48214100,
+              49054200,
+              49759600,
+              47858900,
+              50504100,
+              49755400,
+              50442200,
+              49188200,
+              49483600,
+              51971000,
+              47466100,
+              54977200,
+              48753600,
+              49325400,
+              51475500,
+              58554900,
+              53496100,
+              68932800,
+              59827500,
+              62215100,
+              57123100,
+              49341100,
+              53569800,
+              56227100,
+              53750400,
+              53158700,
+              58573600,
+              51081000,
+              55283100,
+              56653800,
+              57381400,
+              65155100,
+              53778800,
+              48801600,
+              51335800,
+              50413800,
+              48863600,
+              48493300,
+              48191400,
+              70556100,
+              63136800,
+              57372300,
+              50447500,
+              52517700,
+              52239200,
+              48943700,
+              48300900,
+              48723300,
+              50112900,
+              50334000,
+              50503700,
+              48827700,
+              49988300,
+              55287400,
+              60792100,
+              56060800,
+              49377400,
+              60914400,
+              55058900,
+              47927400,
+              48043800,
+              49870900,
+              50150200,
+              53981000,
+              49170300,
+              50743700,
+              48702600,
+              48544600,
+              56743500,
+              51764000,
+              52966600,
+              47426800,
+              48388100,
+              47515300,
+              48193600,
+              48179900,
+              50087900
+            ]
+          },
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 49.89605,
+            "p95_ms": 65.62053,
+            "batch_p50_ms": 49.89605,
+            "batch_p95_ms": 65.62053,
+            "qps": 19.0758882650113,
+            "total_s": 6.7100414,
+            "batch_ns": [
+              48568300,
+              51237700,
+              52597000,
+              48577700,
+              50147700,
+              52005000,
+              52857400,
+              49476500,
+              48209800,
+              63726400,
+              73727800,
+              54185800,
+              52411200,
+              65425400,
+              59692900,
+              49350600,
+              62774900,
+              70767400,
+              56389200,
+              51779500,
+              56059500,
+              50059200,
+              77861000,
+              53025300,
+              51349500,
+              49441800,
+              49057200,
+              51263500,
+              49713800,
+              53137600,
+              52889500,
+              50147600,
+              50151900,
+              51626000,
+              48676500,
+              50644800,
+              50020700,
+              48389600,
+              53290200,
+              54681200,
+              48998800,
+              49482900,
+              48705200,
+              47527100,
+              49093400,
+              55719100,
+              48539400,
+              48336200,
+              50288800,
+              46915500,
+              47202100,
+              48066800,
+              48587100,
+              58391900,
+              59039100,
+              51008100,
+              51867400,
+              48349900,
+              48936000,
+              49696100,
+              48672800,
+              47588700,
+              49000600,
+              48756400,
+              56655900,
+              48888400,
+              46771700,
+              46945700,
+              48399600,
+              49975600,
+              48250800,
+              48053100,
+              47000700,
+              47987600,
+              60826800,
+              58407000,
+              49816500,
+              48363700,
+              48976300,
+              47873000,
+              49271900,
+              47541400,
+              48157900,
+              49412300,
+              47074000,
+              47412000,
+              48822500,
+              48174100,
+              47812000,
+              48565600,
+              48666400,
+              50595000,
+              48195000,
+              48724600,
+              50253500,
+              52650600,
+              48375800,
+              48697400,
+              50122400,
+              77376800,
+              49020400,
+              49196100,
+              65725600,
+              85280600,
+              48181600,
+              62499100,
+              75432800,
+              50997400,
+              50477800,
+              50188200,
+              51489100,
+              51536800,
+              53479100,
+              54624500,
+              60507600,
+              59855600,
+              50576300,
+              48564300,
+              49085900,
+              49735000,
+              50130400,
+              50236400,
+              55264100,
+              63564700,
+              49746900,
+              49458600,
+              49348500,
+              52580400
+            ]
+          },
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 51.53545,
+            "p95_ms": 66.57920999999999,
+            "batch_p50_ms": 51.53545,
+            "batch_p95_ms": 66.57920999999999,
+            "qps": 18.750384437813743,
+            "total_s": 6.8265267,
+            "batch_ns": [
+              51308200,
+              49022400,
+              53501800,
+              55881200,
+              49737300,
+              53812800,
+              51638800,
+              50422500,
+              46295100,
+              53565000,
+              47109400,
+              69021000,
+              59168500,
+              52154400,
+              58625900,
+              50547500,
+              56366700,
+              48545100,
+              54229800,
+              57490100,
+              65444700,
+              59007000,
+              55932500,
+              51475200,
+              73061000,
+              52813700,
+              58857400,
+              49689500,
+              54616900,
+              50991300,
+              46979900,
+              48203200,
+              51804800,
+              48497100,
+              60066900,
+              52834200,
+              67862500,
+              60953600,
+              72008400,
+              62323000,
+              57459900,
+              49010800,
+              51595700,
+              50153800,
+              51363700,
+              52345500,
+              49459000,
+              52421000,
+              50469100,
+              47549900,
+              52134700,
+              50010800,
+              61600600,
+              49786100,
+              49167600,
+              51115600,
+              49211400,
+              57292600,
+              51083100,
+              49854600,
+              48122500,
+              48186300,
+              49344000,
+              51917300,
+              56095600,
+              57542600,
+              48274000,
+              51995300,
+              49438100,
+              50088900,
+              51191100,
+              50233500,
+              48203100,
+              49601900,
+              47828400,
+              51796100,
+              55154900,
+              50020800,
+              50880400,
+              53964500,
+              48728400,
+              46597000,
+              48147200,
+              50265000,
+              49812200,
+              50927500,
+              50514100,
+              53349000,
+              58874200,
+              56347600,
+              47799700,
+              51124200,
+              49855800,
+              50061000,
+              61671500,
+              76624300,
+              67190100,
+              51339200,
+              58276500,
+              48662100,
+              48762100,
+              48347800,
+              51753400,
+              48031000,
+              53519600,
+              49523500,
+              50537100,
+              59741200,
+              74385400,
+              55807300,
+              48044900,
+              57475700,
+              49364700,
+              55393400,
+              51825800,
+              51642400,
+              52360800,
+              49298000,
+              53842400,
+              53034400,
+              47820100,
+              53026800,
+              48074200,
+              56540900,
+              48916500,
+              59460000,
+              57335100,
+              51664500
+            ]
+          }
+        ],
+        "unique_timed": 128,
+        "warmup_queries_before_extended": 16,
+        "uniform_order_sha": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "precision": "native float64",
+        "static_preprocess_ms": 0.0005,
+        "resident_numeric_bank_bytes": 13074432,
+        "resident_numeric_bytes_definition": "B0 z/q/physical only; B1/B2 z/q/physical, h, component codes, normalizers",
+        "bank_z_q_c_bytes": 13074432,
+        "candidate_rows_mean": 4096.0,
+        "candidate_rows_min": 4096,
+        "candidate_rows_max": 4096,
+        "strata": {
+          "2": {
+            "queries": 12,
+            "reference_rows_reaching_distance": 4096
+          },
+          "3": {
+            "queries": 37,
+            "reference_rows_reaching_distance": 4096
+          },
+          "4": {
+            "queries": 33,
+            "reference_rows_reaching_distance": 4096
+          },
+          "5": {
+            "queries": 6,
+            "reference_rows_reaching_distance": 4096
+          },
+          "6": {
+            "queries": 12,
+            "reference_rows_reaching_distance": 4096
+          },
+          "7": {
+            "queries": 18,
+            "reference_rows_reaching_distance": 4096
+          },
+          "8": {
+            "queries": 10,
+            "reference_rows_reaching_distance": 4096
+          }
+        },
+        "support_max_abs_vs_serial64": 0.0,
+        "compatible_count_mismatches_vs_serial64": 0,
+        "compatible_count_mismatches_vs_archive": 0,
+        "vs_serial64": {
+          "max_abs_ensemble": 0.0,
+          "max_abs_all_heads": 0.0,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_archive": {
+          "max_abs_ensemble": 2.5961707450505855e-08,
+          "max_abs_all_heads": 2.6276048004092445e-08,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "pid": 2364,
+        "rss_peak_mib": 102.28125,
+        "rss_now_mib": 53.9609375,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          }
+        ]
+      },
+      "B1": {
+        "method": "B1",
+        "original18": {
+          "timing": {
+            "batches": 18,
+            "queries": 18,
+            "logical_batch": 1,
+            "p50_ms": 29.07025,
+            "p95_ms": 31.05852,
+            "batch_p50_ms": 29.07025,
+            "batch_p95_ms": 31.05852,
+            "qps": 34.013721135105904,
+            "total_s": 0.5291982,
+            "batch_ns": [
+              29012300,
+              30287900,
+              29776500,
+              28941500,
+              28893200,
+              29509400,
+              28765100,
+              28606900,
+              28427600,
+              30098200,
+              28524400,
+              29128200,
+              29207100,
+              28945600,
+              29261700,
+              30895500,
+              28934800,
+              31982300
+            ]
+          },
+          "rss_peak_mib_at_end": 104.5703125,
+          "vs_serial64": {
+            "max_abs_ensemble": 0.0,
+            "max_abs_all_heads": 0.0,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          },
+          "vs_archive": {
+            "max_abs_ensemble": 1.969155860592764e-08,
+            "max_abs_all_heads": 1.9929977668198262e-08,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          },
+          "support_max_abs_vs_serial64": 4.440892098500626e-16,
+          "compatible_count_mismatches": 0
+        },
+        "timing": {
+          "batches": 384,
+          "queries": 384,
+          "logical_batch": 1,
+          "p50_ms": 29.2144,
+          "p95_ms": 37.492925,
+          "batch_p50_ms": 29.2144,
+          "batch_p95_ms": 37.492925,
+          "qps": 39.39894366917561,
+          "total_s": 9.7464542,
+          "batch_ns": [
+            34794900,
+            34600000,
+            32783400,
+            31201000,
+            29786600,
+            32417200,
+            34745900,
+            32502500,
+            30186700,
+            30224300,
+            34004200,
+            32747800,
+            30296500,
+            28992900,
+            30680900,
+            28471900,
+            29287900,
+            28848000,
+            28794800,
+            28674200,
+            28510800,
+            29561400,
+            28247400,
+            28287600,
+            28009800,
+            28762300,
+            28946100,
+            28713600,
+            28995000,
+            30014800,
+            29195600,
+            29757900,
+            31762500,
+            29537400,
+            29210400,
+            30042900,
+            29595900,
+            31838600,
+            29579600,
+            32248000,
+            29845500,
+            14933900,
+            15754300,
+            22152600,
+            15855500,
+            18385000,
+            19637900,
+            17969800,
+            16196500,
+            16799100,
+            3459900,
+            3279900,
+            3283700,
+            3042800,
+            3083200,
+            2950700,
+            14463300,
+            3270000,
+            3188500,
+            15189000,
+            20284100,
+            3601000,
+            4730000,
+            24755300,
+            36992000,
+            43630600,
+            40653700,
+            44094900,
+            41679800,
+            35493800,
+            33321500,
+            34785400,
+            29722100,
+            32905100,
+            37739300,
+            28919200,
+            30420700,
+            29427600,
+            30515500,
+            31662900,
+            29453700,
+            31120000,
+            29380100,
+            29583500,
+            29684800,
+            29473100,
+            30207300,
+            31075000,
+            31005900,
+            30800800,
+            30696300,
+            30210400,
+            30230100,
+            30014900,
+            30866300,
+            29864000,
+            32030300,
+            36179300,
+            43221800,
+            50562100,
+            37501100,
+            29039100,
+            30636500,
+            31400100,
+            37174400,
+            18440100,
+            16655900,
+            18665400,
+            15043200,
+            14592100,
+            15364200,
+            14686000,
+            14553000,
+            15255500,
+            16343300,
+            15904800,
+            15882900,
+            15930900,
+            15465300,
+            15715700,
+            15328900,
+            15111000,
+            14736500,
+            14542600,
+            14589600,
+            14909400,
+            14891600,
+            14686200,
+            29460800,
+            28779800,
+            29531600,
+            28542400,
+            33452100,
+            34987000,
+            40666100,
+            34015500,
+            35740000,
+            29928600,
+            29523100,
+            28366000,
+            29551500,
+            32063700,
+            34156400,
+            28888300,
+            29122800,
+            28653200,
+            30097900,
+            28939400,
+            28391200,
+            29953400,
+            30628000,
+            29668800,
+            29801200,
+            44300900,
+            30344600,
+            30722500,
+            31430800,
+            30858000,
+            32845900,
+            32166300,
+            30349700,
+            28875700,
+            31296400,
+            28551700,
+            31201900,
+            37079000,
+            28776600,
+            30370900,
+            31798400,
+            16996200,
+            18035800,
+            15374900,
+            14995900,
+            15374500,
+            15672300,
+            14832100,
+            16443600,
+            14886100,
+            3286800,
+            3077700,
+            3140100,
+            3387400,
+            3281500,
+            3229100,
+            15465300,
+            3499700,
+            3340400,
+            15987100,
+            14690900,
+            3299200,
+            3195000,
+            14883600,
+            31596100,
+            35061400,
+            31570100,
+            29318700,
+            33702900,
+            30208100,
+            31124000,
+            31467600,
+            35987400,
+            30948200,
+            31581600,
+            29569500,
+            30055800,
+            33289200,
+            29217300,
+            49181600,
+            33991100,
+            30679400,
+            29277200,
+            28812800,
+            30520700,
+            29852300,
+            29784800,
+            29923800,
+            30798000,
+            29664000,
+            29325600,
+            28875100,
+            28542100,
+            28916100,
+            29596100,
+            32544700,
+            31797800,
+            32726500,
+            30875200,
+            29305100,
+            28120300,
+            29566000,
+            28083900,
+            29735900,
+            30365000,
+            14825900,
+            15420200,
+            14636300,
+            15317900,
+            15283800,
+            14826200,
+            16111500,
+            14831800,
+            15269300,
+            14887100,
+            15217400,
+            15604100,
+            16487300,
+            22510200,
+            20017900,
+            17935200,
+            22671000,
+            16049000,
+            14670600,
+            17359200,
+            18642200,
+            19670000,
+            19504700,
+            28882600,
+            30456400,
+            32115000,
+            31868300,
+            29724400,
+            33265500,
+            30916300,
+            37817600,
+            33127900,
+            29710500,
+            36831200,
+            30279600,
+            33381900,
+            31196100,
+            45400500,
+            44484300,
+            40237600,
+            46665700,
+            36406300,
+            30714600,
+            40317400,
+            36287900,
+            34603500,
+            30787400,
+            31485100,
+            30487500,
+            28602600,
+            29051100,
+            30083900,
+            28241300,
+            30092700,
+            35010800,
+            37446600,
+            30051100,
+            33884700,
+            29211500,
+            28524300,
+            28812500,
+            29133100,
+            29360900,
+            29147200,
+            15360000,
+            16799600,
+            16078200,
+            14234500,
+            15583200,
+            14599200,
+            13999700,
+            14637900,
+            14982500,
+            3098700,
+            2976000,
+            3027800,
+            2928700,
+            2921600,
+            2991100,
+            13859900,
+            3239900,
+            3055900,
+            14592000,
+            14806700,
+            3216400,
+            3294600,
+            14970800,
+            29690800,
+            37275200,
+            34893200,
+            33200500,
+            29054100,
+            31452500,
+            29282700,
+            29586500,
+            29401400,
+            32757600,
+            28592900,
+            27762600,
+            27929800,
+            28207500,
+            28115500,
+            30188100,
+            31696200,
+            29537300,
+            29495900,
+            30056200,
+            29164600,
+            29622800,
+            29464700,
+            28877800,
+            29187700,
+            29900300,
+            36650300,
+            32914300,
+            29792300,
+            28531900,
+            29939200,
+            28825500,
+            29424600,
+            28838600,
+            30391900,
+            32823000,
+            29438300,
+            34386400,
+            75039800,
+            46467700,
+            34834900,
+            19084200,
+            17649700,
+            14619900,
+            14595200,
+            21074200,
+            37865600,
+            26417300,
+            19817800,
+            14890900,
+            19849100,
+            24164300,
+            21568100,
+            15534700,
+            16044500,
+            17041600,
+            21080200,
+            16475500,
+            16028600,
+            15688700,
+            15065800,
+            14350700,
+            15337200,
+            14956100
+          ]
+        },
+        "rounds": [
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 29.334,
+            "p95_ms": 37.65593,
+            "batch_p50_ms": 29.334,
+            "batch_p95_ms": 37.65593,
+            "qps": 39.48618844080086,
+            "total_s": 3.2416398,
+            "batch_ns": [
+              34794900,
+              34600000,
+              32783400,
+              31201000,
+              29786600,
+              32417200,
+              34745900,
+              32502500,
+              30186700,
+              30224300,
+              34004200,
+              32747800,
+              30296500,
+              28992900,
+              30680900,
+              28471900,
+              29287900,
+              28848000,
+              28794800,
+              28674200,
+              28510800,
+              29561400,
+              28247400,
+              28287600,
+              28009800,
+              28762300,
+              28946100,
+              28713600,
+              28995000,
+              30014800,
+              29195600,
+              29757900,
+              31762500,
+              29537400,
+              29210400,
+              30042900,
+              29595900,
+              31838600,
+              29579600,
+              32248000,
+              29845500,
+              14933900,
+              15754300,
+              22152600,
+              15855500,
+              18385000,
+              19637900,
+              17969800,
+              16196500,
+              16799100,
+              3459900,
+              3279900,
+              3283700,
+              3042800,
+              3083200,
+              2950700,
+              14463300,
+              3270000,
+              3188500,
+              15189000,
+              20284100,
+              3601000,
+              4730000,
+              24755300,
+              36992000,
+              43630600,
+              40653700,
+              44094900,
+              41679800,
+              35493800,
+              33321500,
+              34785400,
+              29722100,
+              32905100,
+              37739300,
+              28919200,
+              30420700,
+              29427600,
+              30515500,
+              31662900,
+              29453700,
+              31120000,
+              29380100,
+              29583500,
+              29684800,
+              29473100,
+              30207300,
+              31075000,
+              31005900,
+              30800800,
+              30696300,
+              30210400,
+              30230100,
+              30014900,
+              30866300,
+              29864000,
+              32030300,
+              36179300,
+              43221800,
+              50562100,
+              37501100,
+              29039100,
+              30636500,
+              31400100,
+              37174400,
+              18440100,
+              16655900,
+              18665400,
+              15043200,
+              14592100,
+              15364200,
+              14686000,
+              14553000,
+              15255500,
+              16343300,
+              15904800,
+              15882900,
+              15930900,
+              15465300,
+              15715700,
+              15328900,
+              15111000,
+              14736500,
+              14542600,
+              14589600,
+              14909400,
+              14891600,
+              14686200
+            ]
+          },
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 29.24725,
+            "p95_ms": 35.03536,
+            "batch_p50_ms": 29.24725,
+            "batch_p95_ms": 35.03536,
+            "qps": 40.20654731583446,
+            "total_s": 3.1835611,
+            "batch_ns": [
+              29460800,
+              28779800,
+              29531600,
+              28542400,
+              33452100,
+              34987000,
+              40666100,
+              34015500,
+              35740000,
+              29928600,
+              29523100,
+              28366000,
+              29551500,
+              32063700,
+              34156400,
+              28888300,
+              29122800,
+              28653200,
+              30097900,
+              28939400,
+              28391200,
+              29953400,
+              30628000,
+              29668800,
+              29801200,
+              44300900,
+              30344600,
+              30722500,
+              31430800,
+              30858000,
+              32845900,
+              32166300,
+              30349700,
+              28875700,
+              31296400,
+              28551700,
+              31201900,
+              37079000,
+              28776600,
+              30370900,
+              31798400,
+              16996200,
+              18035800,
+              15374900,
+              14995900,
+              15374500,
+              15672300,
+              14832100,
+              16443600,
+              14886100,
+              3286800,
+              3077700,
+              3140100,
+              3387400,
+              3281500,
+              3229100,
+              15465300,
+              3499700,
+              3340400,
+              15987100,
+              14690900,
+              3299200,
+              3195000,
+              14883600,
+              31596100,
+              35061400,
+              31570100,
+              29318700,
+              33702900,
+              30208100,
+              31124000,
+              31467600,
+              35987400,
+              30948200,
+              31581600,
+              29569500,
+              30055800,
+              33289200,
+              29217300,
+              49181600,
+              33991100,
+              30679400,
+              29277200,
+              28812800,
+              30520700,
+              29852300,
+              29784800,
+              29923800,
+              30798000,
+              29664000,
+              29325600,
+              28875100,
+              28542100,
+              28916100,
+              29596100,
+              32544700,
+              31797800,
+              32726500,
+              30875200,
+              29305100,
+              28120300,
+              29566000,
+              28083900,
+              29735900,
+              30365000,
+              14825900,
+              15420200,
+              14636300,
+              15317900,
+              15283800,
+              14826200,
+              16111500,
+              14831800,
+              15269300,
+              14887100,
+              15217400,
+              15604100,
+              16487300,
+              22510200,
+              20017900,
+              17935200,
+              22671000,
+              16049000,
+              14670600,
+              17359200,
+              18642200,
+              19670000,
+              19504700
+            ]
+          },
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 29.17615,
+            "p95_ms": 39.407399999999974,
+            "batch_p50_ms": 29.17615,
+            "batch_p95_ms": 39.407399999999974,
+            "qps": 38.539668142745995,
+            "total_s": 3.3212533,
+            "batch_ns": [
+              28882600,
+              30456400,
+              32115000,
+              31868300,
+              29724400,
+              33265500,
+              30916300,
+              37817600,
+              33127900,
+              29710500,
+              36831200,
+              30279600,
+              33381900,
+              31196100,
+              45400500,
+              44484300,
+              40237600,
+              46665700,
+              36406300,
+              30714600,
+              40317400,
+              36287900,
+              34603500,
+              30787400,
+              31485100,
+              30487500,
+              28602600,
+              29051100,
+              30083900,
+              28241300,
+              30092700,
+              35010800,
+              37446600,
+              30051100,
+              33884700,
+              29211500,
+              28524300,
+              28812500,
+              29133100,
+              29360900,
+              29147200,
+              15360000,
+              16799600,
+              16078200,
+              14234500,
+              15583200,
+              14599200,
+              13999700,
+              14637900,
+              14982500,
+              3098700,
+              2976000,
+              3027800,
+              2928700,
+              2921600,
+              2991100,
+              13859900,
+              3239900,
+              3055900,
+              14592000,
+              14806700,
+              3216400,
+              3294600,
+              14970800,
+              29690800,
+              37275200,
+              34893200,
+              33200500,
+              29054100,
+              31452500,
+              29282700,
+              29586500,
+              29401400,
+              32757600,
+              28592900,
+              27762600,
+              27929800,
+              28207500,
+              28115500,
+              30188100,
+              31696200,
+              29537300,
+              29495900,
+              30056200,
+              29164600,
+              29622800,
+              29464700,
+              28877800,
+              29187700,
+              29900300,
+              36650300,
+              32914300,
+              29792300,
+              28531900,
+              29939200,
+              28825500,
+              29424600,
+              28838600,
+              30391900,
+              32823000,
+              29438300,
+              34386400,
+              75039800,
+              46467700,
+              34834900,
+              19084200,
+              17649700,
+              14619900,
+              14595200,
+              21074200,
+              37865600,
+              26417300,
+              19817800,
+              14890900,
+              19849100,
+              24164300,
+              21568100,
+              15534700,
+              16044500,
+              17041600,
+              21080200,
+              16475500,
+              16028600,
+              15688700,
+              15065800,
+              14350700,
+              15337200,
+              14956100
+            ]
+          }
+        ],
+        "unique_timed": 128,
+        "warmup_queries_before_extended": 16,
+        "uniform_order_sha": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "precision": "float64",
+        "static_preprocess_ms": 12.6568,
+        "resident_numeric_bank_bytes": 25948288,
+        "resident_numeric_bytes_definition": "B0 z/q/physical only; B1/B2 z/q/physical, h, component codes, normalizers",
+        "bank_z_q_c_bytes": 25886720,
+        "candidate_rows_mean": 3091.453125,
+        "candidate_rows_min": 415,
+        "candidate_rows_max": 3908,
+        "strata": {
+          "2": {
+            "queries": 12,
+            "reference_rows_reaching_distance": 3908
+          },
+          "3": {
+            "queries": 37,
+            "reference_rows_reaching_distance": 3908
+          },
+          "4": {
+            "queries": 33,
+            "reference_rows_reaching_distance": 3908
+          },
+          "5": {
+            "queries": 6,
+            "reference_rows_reaching_distance": 1975
+          },
+          "6": {
+            "queries": 12,
+            "reference_rows_reaching_distance": 1975
+          },
+          "7": {
+            "queries": 18,
+            "reference_rows_reaching_distance": 1975
+          },
+          "8": {
+            "queries": 10,
+            "reference_rows_reaching_distance": 415
+          }
+        },
+        "support_max_abs_vs_serial64": 4.440892098500626e-16,
+        "compatible_count_mismatches_vs_serial64": 0,
+        "compatible_count_mismatches_vs_archive": 0,
+        "vs_serial64": {
+          "max_abs_ensemble": 0.0,
+          "max_abs_all_heads": 0.0,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_archive": {
+          "max_abs_ensemble": 2.5961707450505855e-08,
+          "max_abs_all_heads": 2.6276048004092445e-08,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "pid": 10468,
+        "rss_peak_mib": 109.70703125,
+        "rss_now_mib": 64.1875,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          }
+        ]
+      },
+      "B2": {
+        "method": "B2",
+        "original18": {
+          "timing": {
+            "batches": 18,
+            "queries": 18,
+            "logical_batch": 1,
+            "p50_ms": 14.99245,
+            "p95_ms": 16.677609999999998,
+            "batch_p50_ms": 14.99245,
+            "batch_p95_ms": 16.677609999999998,
+            "qps": 65.64872243938981,
+            "total_s": 0.2741866,
+            "batch_ns": [
+              15689800,
+              14480500,
+              14150600,
+              15356800,
+              14781800,
+              14515500,
+              14680000,
+              15800700,
+              17909600,
+              16460200,
+              15396700,
+              16112300,
+              14944600,
+              14535200,
+              14207000,
+              15290500,
+              14834500,
+              15040300
+            ]
+          },
+          "rss_peak_mib_at_end": 69.515625,
+          "vs_serial64": {
+            "max_abs_ensemble": 3.6465559105636203e-07,
+            "max_abs_all_heads": 3.690707721659692e-07,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          },
+          "vs_archive": {
+            "max_abs_ensemble": 3.6465559105636203e-07,
+            "max_abs_all_heads": 3.690707721659692e-07,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          },
+          "support_max_abs_vs_serial64": 3.928783898210497e-08,
+          "compatible_count_mismatches": 0
+        },
+        "timing": {
+          "batches": 384,
+          "queries": 384,
+          "logical_batch": 1,
+          "p50_ms": 14.7398,
+          "p95_ms": 18.54649999999999,
+          "batch_p50_ms": 14.7398,
+          "batch_p95_ms": 18.54649999999999,
+          "qps": 80.76130994844736,
+          "total_s": 4.754752,
+          "batch_ns": [
+            15682600,
+            14719100,
+            15076800,
+            15710000,
+            15250800,
+            15119700,
+            15286100,
+            15696600,
+            15080500,
+            15110200,
+            14718000,
+            13860500,
+            14235600,
+            14029900,
+            14799900,
+            14341200,
+            15194300,
+            14343500,
+            14849400,
+            14763900,
+            15013900,
+            15415100,
+            14646700,
+            14657500,
+            14543200,
+            15359300,
+            15314700,
+            14887400,
+            15616500,
+            15072100,
+            17144300,
+            14736600,
+            15057000,
+            15666900,
+            15331800,
+            15692300,
+            14910900,
+            16059400,
+            15956200,
+            16196600,
+            15977700,
+            7437200,
+            7858000,
+            7682000,
+            7557600,
+            7297900,
+            7841200,
+            7686900,
+            8531800,
+            7571600,
+            11537200,
+            1774100,
+            1562700,
+            1651600,
+            1597000,
+            1645100,
+            6997600,
+            1744400,
+            1703000,
+            8437800,
+            7598900,
+            1865700,
+            1812000,
+            7575600,
+            15518400,
+            15121400,
+            15096600,
+            14694100,
+            14283900,
+            14881600,
+            15282200,
+            15611700,
+            15000000,
+            15440500,
+            15585900,
+            14989400,
+            15507500,
+            16210100,
+            14753900,
+            14565900,
+            15234600,
+            15237800,
+            14938400,
+            15620300,
+            15387500,
+            14756500,
+            14389400,
+            16096600,
+            16219800,
+            15617600,
+            15805200,
+            15980400,
+            16405100,
+            14737000,
+            15755300,
+            16556200,
+            15821000,
+            15051700,
+            15139000,
+            15514300,
+            15770200,
+            17031400,
+            15206500,
+            15103100,
+            15889100,
+            7362600,
+            7461000,
+            7189500,
+            7895600,
+            7377100,
+            7168800,
+            7243900,
+            7260900,
+            7512700,
+            7592700,
+            7296500,
+            7499000,
+            7321100,
+            7958800,
+            7277500,
+            7857700,
+            7957200,
+            7686800,
+            7949200,
+            7759500,
+            7144100,
+            8179900,
+            9125100,
+            16411200,
+            15793500,
+            15215700,
+            14815200,
+            14700500,
+            14600400,
+            15638200,
+            16393000,
+            15937900,
+            19173200,
+            17402900,
+            15429600,
+            16024800,
+            14547000,
+            15467800,
+            15058900,
+            15624900,
+            16087300,
+            16714900,
+            15270500,
+            14746500,
+            15465200,
+            14070700,
+            14244100,
+            14640500,
+            15986900,
+            17793500,
+            16889200,
+            18057300,
+            14648300,
+            14495300,
+            14355000,
+            15665300,
+            14687000,
+            20832700,
+            22308700,
+            18634900,
+            21315900,
+            22807300,
+            17816200,
+            14313700,
+            7734700,
+            7945100,
+            7662800,
+            7782700,
+            7315500,
+            6879000,
+            7051500,
+            7038800,
+            7140300,
+            1874900,
+            1900200,
+            1680600,
+            1783500,
+            1742600,
+            1698100,
+            7212200,
+            1710000,
+            1908700,
+            7286300,
+            7093100,
+            1805100,
+            1562100,
+            7666600,
+            14742600,
+            14491100,
+            15316300,
+            16229000,
+            15658600,
+            14427600,
+            14494500,
+            16070200,
+            14646100,
+            14630900,
+            14695200,
+            14852900,
+            14312700,
+            14099100,
+            16080800,
+            15231300,
+            16541900,
+            14684800,
+            14808700,
+            14801500,
+            14372300,
+            15583800,
+            15885000,
+            16340600,
+            15975500,
+            15869700,
+            15040600,
+            15197800,
+            17877500,
+            14912500,
+            15004200,
+            19780400,
+            21830600,
+            22410900,
+            18985600,
+            22020000,
+            16254200,
+            15157200,
+            20619600,
+            23091600,
+            21259800,
+            7736400,
+            7902000,
+            7363700,
+            6945000,
+            7571800,
+            7249100,
+            7625700,
+            7984700,
+            7544800,
+            7614200,
+            7265300,
+            7868300,
+            7226100,
+            6870700,
+            7662700,
+            7361400,
+            7803800,
+            7811300,
+            7205600,
+            7388800,
+            8155100,
+            8094300,
+            7225800,
+            15387200,
+            15443400,
+            16164000,
+            15610600,
+            15125400,
+            14527000,
+            14012200,
+            14148100,
+            16814000,
+            15030100,
+            14749700,
+            18580400,
+            15064700,
+            14443200,
+            14703700,
+            15735100,
+            15236700,
+            14343900,
+            14192300,
+            15714100,
+            15836300,
+            17452600,
+            16592400,
+            15026200,
+            14902800,
+            14640500,
+            15441300,
+            15032300,
+            16217500,
+            15436700,
+            14841500,
+            14493600,
+            13948400,
+            14888200,
+            15038800,
+            16581000,
+            18354400,
+            14368000,
+            15157900,
+            13897000,
+            14318700,
+            8075600,
+            7238500,
+            7247000,
+            7045500,
+            7501800,
+            7527800,
+            7299800,
+            7969400,
+            7830600,
+            1696100,
+            1808900,
+            1873300,
+            1789900,
+            1741600,
+            1667300,
+            6755000,
+            1615700,
+            1541600,
+            6809400,
+            7383000,
+            2019600,
+            1886900,
+            7225900,
+            15340700,
+            15375100,
+            14943100,
+            15499600,
+            15056800,
+            14954600,
+            15675000,
+            15288900,
+            14903000,
+            14919200,
+            15256700,
+            15617800,
+            15626100,
+            15877800,
+            16177100,
+            15079700,
+            15211000,
+            14987700,
+            15339200,
+            15462900,
+            18848600,
+            19777700,
+            15111000,
+            14955700,
+            14802100,
+            15570000,
+            15418500,
+            18762600,
+            23015200,
+            18911000,
+            18218900,
+            15629800,
+            15632600,
+            14550200,
+            14172400,
+            16664700,
+            14618200,
+            14515600,
+            15042800,
+            15050400,
+            16643500,
+            7019300,
+            7461700,
+            8174400,
+            7593100,
+            8483500,
+            8497400,
+            7575300,
+            7897000,
+            7583900,
+            7904100,
+            7346300,
+            7258800,
+            7856300,
+            7509900,
+            7315900,
+            7131100,
+            7560400,
+            7735700,
+            7880000,
+            7890700,
+            7391700,
+            6934600,
+            6911600
+          ]
+        },
+        "rounds": [
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 14.7602,
+            "p95_ms": 16.1616,
+            "batch_p50_ms": 14.7602,
+            "batch_p95_ms": 16.1616,
+            "qps": 82.3163883118703,
+            "total_s": 1.5549759,
+            "batch_ns": [
+              15682600,
+              14719100,
+              15076800,
+              15710000,
+              15250800,
+              15119700,
+              15286100,
+              15696600,
+              15080500,
+              15110200,
+              14718000,
+              13860500,
+              14235600,
+              14029900,
+              14799900,
+              14341200,
+              15194300,
+              14343500,
+              14849400,
+              14763900,
+              15013900,
+              15415100,
+              14646700,
+              14657500,
+              14543200,
+              15359300,
+              15314700,
+              14887400,
+              15616500,
+              15072100,
+              17144300,
+              14736600,
+              15057000,
+              15666900,
+              15331800,
+              15692300,
+              14910900,
+              16059400,
+              15956200,
+              16196600,
+              15977700,
+              7437200,
+              7858000,
+              7682000,
+              7557600,
+              7297900,
+              7841200,
+              7686900,
+              8531800,
+              7571600,
+              11537200,
+              1774100,
+              1562700,
+              1651600,
+              1597000,
+              1645100,
+              6997600,
+              1744400,
+              1703000,
+              8437800,
+              7598900,
+              1865700,
+              1812000,
+              7575600,
+              15518400,
+              15121400,
+              15096600,
+              14694100,
+              14283900,
+              14881600,
+              15282200,
+              15611700,
+              15000000,
+              15440500,
+              15585900,
+              14989400,
+              15507500,
+              16210100,
+              14753900,
+              14565900,
+              15234600,
+              15237800,
+              14938400,
+              15620300,
+              15387500,
+              14756500,
+              14389400,
+              16096600,
+              16219800,
+              15617600,
+              15805200,
+              15980400,
+              16405100,
+              14737000,
+              15755300,
+              16556200,
+              15821000,
+              15051700,
+              15139000,
+              15514300,
+              15770200,
+              17031400,
+              15206500,
+              15103100,
+              15889100,
+              7362600,
+              7461000,
+              7189500,
+              7895600,
+              7377100,
+              7168800,
+              7243900,
+              7260900,
+              7512700,
+              7592700,
+              7296500,
+              7499000,
+              7321100,
+              7958800,
+              7277500,
+              7857700,
+              7957200,
+              7686800,
+              7949200,
+              7759500,
+              7144100,
+              8179900,
+              9125100
+            ]
+          },
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 14.6859,
+            "p95_ms": 21.296265,
+            "batch_p50_ms": 14.6859,
+            "batch_p95_ms": 21.296265,
+            "qps": 78.46417172668625,
+            "total_s": 1.6313178,
+            "batch_ns": [
+              16411200,
+              15793500,
+              15215700,
+              14815200,
+              14700500,
+              14600400,
+              15638200,
+              16393000,
+              15937900,
+              19173200,
+              17402900,
+              15429600,
+              16024800,
+              14547000,
+              15467800,
+              15058900,
+              15624900,
+              16087300,
+              16714900,
+              15270500,
+              14746500,
+              15465200,
+              14070700,
+              14244100,
+              14640500,
+              15986900,
+              17793500,
+              16889200,
+              18057300,
+              14648300,
+              14495300,
+              14355000,
+              15665300,
+              14687000,
+              20832700,
+              22308700,
+              18634900,
+              21315900,
+              22807300,
+              17816200,
+              14313700,
+              7734700,
+              7945100,
+              7662800,
+              7782700,
+              7315500,
+              6879000,
+              7051500,
+              7038800,
+              7140300,
+              1874900,
+              1900200,
+              1680600,
+              1783500,
+              1742600,
+              1698100,
+              7212200,
+              1710000,
+              1908700,
+              7286300,
+              7093100,
+              1805100,
+              1562100,
+              7666600,
+              14742600,
+              14491100,
+              15316300,
+              16229000,
+              15658600,
+              14427600,
+              14494500,
+              16070200,
+              14646100,
+              14630900,
+              14695200,
+              14852900,
+              14312700,
+              14099100,
+              16080800,
+              15231300,
+              16541900,
+              14684800,
+              14808700,
+              14801500,
+              14372300,
+              15583800,
+              15885000,
+              16340600,
+              15975500,
+              15869700,
+              15040600,
+              15197800,
+              17877500,
+              14912500,
+              15004200,
+              19780400,
+              21830600,
+              22410900,
+              18985600,
+              22020000,
+              16254200,
+              15157200,
+              20619600,
+              23091600,
+              21259800,
+              7736400,
+              7902000,
+              7363700,
+              6945000,
+              7571800,
+              7249100,
+              7625700,
+              7984700,
+              7544800,
+              7614200,
+              7265300,
+              7868300,
+              7226100,
+              6870700,
+              7662700,
+              7361400,
+              7803800,
+              7811300,
+              7205600,
+              7388800,
+              8155100,
+              8094300,
+              7225800
+            ]
+          },
+          {
+            "batches": 128,
+            "queries": 128,
+            "logical_batch": 1,
+            "p50_ms": 14.7759,
+            "p95_ms": 18.306975,
+            "batch_p50_ms": 14.7759,
+            "batch_p95_ms": 18.306975,
+            "qps": 81.60880018295673,
+            "total_s": 1.5684583,
+            "batch_ns": [
+              15387200,
+              15443400,
+              16164000,
+              15610600,
+              15125400,
+              14527000,
+              14012200,
+              14148100,
+              16814000,
+              15030100,
+              14749700,
+              18580400,
+              15064700,
+              14443200,
+              14703700,
+              15735100,
+              15236700,
+              14343900,
+              14192300,
+              15714100,
+              15836300,
+              17452600,
+              16592400,
+              15026200,
+              14902800,
+              14640500,
+              15441300,
+              15032300,
+              16217500,
+              15436700,
+              14841500,
+              14493600,
+              13948400,
+              14888200,
+              15038800,
+              16581000,
+              18354400,
+              14368000,
+              15157900,
+              13897000,
+              14318700,
+              8075600,
+              7238500,
+              7247000,
+              7045500,
+              7501800,
+              7527800,
+              7299800,
+              7969400,
+              7830600,
+              1696100,
+              1808900,
+              1873300,
+              1789900,
+              1741600,
+              1667300,
+              6755000,
+              1615700,
+              1541600,
+              6809400,
+              7383000,
+              2019600,
+              1886900,
+              7225900,
+              15340700,
+              15375100,
+              14943100,
+              15499600,
+              15056800,
+              14954600,
+              15675000,
+              15288900,
+              14903000,
+              14919200,
+              15256700,
+              15617800,
+              15626100,
+              15877800,
+              16177100,
+              15079700,
+              15211000,
+              14987700,
+              15339200,
+              15462900,
+              18848600,
+              19777700,
+              15111000,
+              14955700,
+              14802100,
+              15570000,
+              15418500,
+              18762600,
+              23015200,
+              18911000,
+              18218900,
+              15629800,
+              15632600,
+              14550200,
+              14172400,
+              16664700,
+              14618200,
+              14515600,
+              15042800,
+              15050400,
+              16643500,
+              7019300,
+              7461700,
+              8174400,
+              7593100,
+              8483500,
+              8497400,
+              7575300,
+              7897000,
+              7583900,
+              7904100,
+              7346300,
+              7258800,
+              7856300,
+              7509900,
+              7315900,
+              7131100,
+              7560400,
+              7735700,
+              7880000,
+              7890700,
+              7391700,
+              6934600,
+              6911600
+            ]
+          }
+        ],
+        "unique_timed": 128,
+        "warmup_queries_before_extended": 16,
+        "uniform_order_sha": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "precision": "float32",
+        "static_preprocess_ms": 8.799,
+        "resident_numeric_bank_bytes": 12998720,
+        "resident_numeric_bytes_definition": "B0 z/q/physical only; B1/B2 z/q/physical, h, component codes, normalizers",
+        "bank_z_q_c_bytes": 12943360,
+        "candidate_rows_mean": 3091.453125,
+        "candidate_rows_min": 415,
+        "candidate_rows_max": 3908,
+        "strata": {
+          "2": {
+            "queries": 12,
+            "reference_rows_reaching_distance": 3908
+          },
+          "3": {
+            "queries": 37,
+            "reference_rows_reaching_distance": 3908
+          },
+          "4": {
+            "queries": 33,
+            "reference_rows_reaching_distance": 3908
+          },
+          "5": {
+            "queries": 6,
+            "reference_rows_reaching_distance": 1975
+          },
+          "6": {
+            "queries": 12,
+            "reference_rows_reaching_distance": 1975
+          },
+          "7": {
+            "queries": 18,
+            "reference_rows_reaching_distance": 1975
+          },
+          "8": {
+            "queries": 10,
+            "reference_rows_reaching_distance": 415
+          }
+        },
+        "support_max_abs_vs_serial64": 1.6705624039659028e-07,
+        "compatible_count_mismatches_vs_serial64": 0,
+        "compatible_count_mismatches_vs_archive": 0,
+        "vs_serial64": {
+          "max_abs_ensemble": 1.4866993822693075e-06,
+          "max_abs_all_heads": 1.5047000552215195e-06,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_archive": {
+          "max_abs_ensemble": 1.4866993822693075e-06,
+          "max_abs_all_heads": 1.5047000552215195e-06,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "pid": 22648,
+        "rss_peak_mib": 74.08203125,
+        "rss_now_mib": 51.21875,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          }
+        ]
+      }
+    },
+    "comparisons": {
+      "B0": {
+        "ref_matrix_mib": 12.46875,
+        "peak_rss_mib": 102.28125,
+        "b0_peak_minus_this_mib": 0.0,
+        "b1_peak_minus_this_mib": 7.42578125,
+        "speedup_p50_vs_B0": 1.0,
+        "speedup_qps_vs_B0": 1.0
+      },
+      "B1": {
+        "ref_matrix_mib": 24.6875,
+        "peak_rss_mib": 109.70703125,
+        "b0_peak_minus_this_mib": -7.42578125,
+        "b1_peak_minus_this_mib": 0.0,
+        "speedup_p50_vs_B0": 1.7203587956624131,
+        "speedup_qps_vs_B0": 2.067407714284442
+      },
+      "B2": {
+        "ref_matrix_mib": 12.34375,
+        "peak_rss_mib": 74.08203125,
+        "b0_peak_minus_this_mib": 28.19921875,
+        "b1_peak_minus_this_mib": 35.625,
+        "speedup_p50_vs_B0": 3.409764718652899,
+        "speedup_qps_vs_B0": 4.2378434458831915
+      }
+    },
+    "timing": "Resident pre-encoded query and bank, timer starts immediately before matching and ends on support and component-count return. B0 native match repeats bank normalization and 3 arms; B1/B2 cached integer-sorted contiguous raw matrices, normalize admitted rows and compute distances inside each query. No margin/score skip. Three passes over identical 128 unique queries, 384 calls per worker.",
+    "optional_B3": {
+      "status": "NOT_TIMED",
+      "seal_sha256": "0d867eeb184c5a33a4eb26705e36af973120ca029b9ddc7123519a59c4346a8f",
+      "archive_rows": 43672,
+      "reason": "No directly loadable local h60-aligned C1 representative bank or sealed 4096-row C1 control; archived original C1 was a different UNSW bank and could change alerts."
+    }
+  },
+  "C": {
+    "results": {
+      "C_CPU_B0_b1": {
+        "timing": {
+          "batches": 128,
+          "queries": 128,
+          "logical_batch": 1,
+          "p50_ms": 1304.53315,
+          "p95_ms": 1780.68137,
+          "batch_p50_ms": 1304.53315,
+          "batch_p95_ms": 1780.68137,
+          "qps": 0.7254830903338586,
+          "total_s": 176.4341605,
+          "batch_ns": [
+            1494805900,
+            1519171700,
+            1422097700,
+            1738275200,
+            1533273300,
+            1609693700,
+            1385433800,
+            1426725600,
+            1358202400,
+            1636759500,
+            1248504800,
+            1832858800,
+            1578736500,
+            1420416000,
+            1722829700,
+            1335436300,
+            1508782800,
+            1761152600,
+            1249151000,
+            1146192000,
+            1684846800,
+            2535152900,
+            1393063000,
+            1258717700,
+            1452068700,
+            1772611100,
+            1994834300,
+            1338750800,
+            1307366200,
+            1174760500,
+            1290474900,
+            1179969700,
+            1178433000,
+            1226143800,
+            1271664500,
+            1521201700,
+            1755753600,
+            1658637400,
+            1693199700,
+            1431009900,
+            1515550900,
+            1449470800,
+            1214388300,
+            1194694900,
+            1647860300,
+            1797830800,
+            1338987200,
+            1266015400,
+            1276504100,
+            1173052300,
+            1258878300,
+            1354826400,
+            1214864800,
+            1201627300,
+            1220769100,
+            1274759800,
+            1319363000,
+            1194969000,
+            1418526700,
+            1345496000,
+            1296143400,
+            1245755800,
+            1678472200,
+            2719666900,
+            1546286100,
+            1521051800,
+            1238261100,
+            1246020800,
+            1356651800,
+            1555639300,
+            1785026900,
+            1529775400,
+            1526702000,
+            1376439400,
+            1240391900,
+            1188316300,
+            1209791000,
+            1407707000,
+            1366225900,
+            1798777500,
+            1418090800,
+            1297213100,
+            1317748900,
+            1234493500,
+            1198638000,
+            1293710100,
+            1216610600,
+            1116487900,
+            1110518600,
+            1148874800,
+            1100522900,
+            1168842900,
+            1297828300,
+            1395418400,
+            1343429300,
+            1505560600,
+            1294139700,
+            1363409100,
+            1146743900,
+            1285547400,
+            1301700100,
+            1168994000,
+            1184885600,
+            1180003400,
+            1474214700,
+            1240401300,
+            1220433800,
+            1455127800,
+            1295116400,
+            1169432300,
+            1208271400,
+            1105797700,
+            1092452600,
+            1129101200,
+            1175666900,
+            1187329300,
+            1444879100,
+            1425251500,
+            1315067700,
+            1195868600,
+            1167113000,
+            1139863900,
+            1122114500,
+            1270433100,
+            1261076900,
+            1183053100,
+            1308067000,
+            1199917400
+          ]
+        },
+        "original18": {
+          "timing": {
+            "batches": 18,
+            "queries": 18,
+            "logical_batch": 1,
+            "p50_ms": 1680.15005,
+            "p95_ms": 2180.244725,
+            "batch_p50_ms": 1680.15005,
+            "batch_p95_ms": 2180.244725,
+            "qps": 0.5563424848292823,
+            "total_s": 32.3541712,
+            "batch_ns": [
+              1613795800,
+              1702981300,
+              1639920800,
+              1417631100,
+              2108139100,
+              2100670000,
+              1627526300,
+              1410852900,
+              1536339100,
+              1657318800,
+              1544513000,
+              1422237000,
+              2173476500,
+              2013673000,
+              1891148700,
+              2184562300,
+              2129902700,
+              2179482800
+            ]
+          },
+          "rss_peak_mib_at_end": 1405.484375,
+          "vs_archive": {
+            "max_abs_ensemble": 3.7950057070190724e-06,
+            "max_abs_all_heads": 5.7026704993745625e-06,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          }
+        },
+        "vs_archive": {
+          "max_abs_ensemble": 8.265177408262048e-06,
+          "max_abs_all_heads": 1.1444091796875e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_serial64": {
+          "max_abs_ensemble": 0.0,
+          "max_abs_all_heads": 0.0,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "support_max_abs_vs_archive": 3.825976546689702e-08,
+        "legacy18_from_core": {
+          "max_abs_ensemble": 0.0,
+          "max_abs_all_heads": 0.0,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "torch_version": "2.8.0+cpu",
+        "cuda_build": null,
+        "torch_intraop": 4,
+        "torch_interop": 14,
+        "physical_batch": 16,
+        "unique_real_rows_per_physical_batch": 1,
+        "shapes": [
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ]
+        ],
+        "encoder_identity": {
+          "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+          "vendor_files": 19
+        },
+        "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "cohort": [
+          "rate03_batch2",
+          "rate07_batch1",
+          "rate03_batch3",
+          "rate06_batch1"
+        ],
+        "warmup": {
+          "batch": "rate03_batch1",
+          "real_rows": 16
+        },
+        "pid": 28508,
+        "rss_peak_mib": 1427.75390625,
+        "rss_now_mib": 1345.27734375,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "version": "0.3.28",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "vcomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "version": null
+          }
+        ]
+      },
+      "C_CPU_B2_b1": {
+        "timing": {
+          "batches": 128,
+          "queries": 128,
+          "logical_batch": 1,
+          "p50_ms": 1226.8776,
+          "p95_ms": 1623.7440399999998,
+          "batch_p50_ms": 1226.8776,
+          "batch_p95_ms": 1623.7440399999998,
+          "qps": 0.7757617244372463,
+          "total_s": 164.9991176,
+          "batch_ns": [
+            1339875100,
+            1791072200,
+            1531521100,
+            1388836300,
+            1206923700,
+            1118146900,
+            1163713100,
+            1135561400,
+            1534732900,
+            1463121200,
+            1328383500,
+            1210425700,
+            1198513400,
+            1203604400,
+            1310381100,
+            1076437500,
+            1113148800,
+            1077216800,
+            1110935200,
+            1200241600,
+            1425367000,
+            1208987700,
+            1548489900,
+            1242174600,
+            1169357800,
+            1242212500,
+            1216375300,
+            1135533600,
+            1106955000,
+            1129640500,
+            1097166400,
+            1105459800,
+            1158749000,
+            1232986100,
+            1489620900,
+            1353021900,
+            1344440300,
+            1089938800,
+            1124325000,
+            1107160600,
+            1128159800,
+            1105487900,
+            1149751900,
+            1209899900,
+            1143472300,
+            1097276700,
+            1204041100,
+            1508013200,
+            1276487000,
+            1185113400,
+            1340839900,
+            1200470700,
+            1509309800,
+            1102745600,
+            1113960000,
+            1064637200,
+            1114106900,
+            1060402700,
+            1164972700,
+            1367379900,
+            1302001000,
+            1197790900,
+            1132126500,
+            1104943800,
+            1075041900,
+            1135323400,
+            1216650200,
+            1197906200,
+            1267272200,
+            1078694200,
+            1057771800,
+            1185175400,
+            1476249300,
+            1228677400,
+            1180596000,
+            1108383800,
+            1139788500,
+            1374205900,
+            1168769500,
+            1251305800,
+            1663038000,
+            1326511900,
+            1225077800,
+            1383833200,
+            1532419000,
+            1595849100,
+            1401882200,
+            1304840900,
+            1385980500,
+            1354868200,
+            1527383500,
+            1218310700,
+            1145911300,
+            1135999100,
+            1194552500,
+            1310916500,
+            1223121700,
+            1441438900,
+            1284912300,
+            1562127300,
+            1629462900,
+            2109032900,
+            1694928900,
+            1272629500,
+            1215596100,
+            1297057500,
+            1266967800,
+            1328124100,
+            1329436800,
+            1170279100,
+            1158380900,
+            1115791900,
+            1152792400,
+            1842242900,
+            1349096700,
+            1539974900,
+            1580795200,
+            1485658900,
+            1438525700,
+            1419819900,
+            1613123300,
+            1492138400,
+            1306347300,
+            1333758300,
+            1348312300,
+            1337155800,
+            1363495700,
+            1633260000
+          ]
+        },
+        "original18": {
+          "timing": {
+            "batches": 18,
+            "queries": 18,
+            "logical_batch": 1,
+            "p50_ms": 1195.95655,
+            "p95_ms": 1588.35822,
+            "batch_p50_ms": 1195.95655,
+            "batch_p95_ms": 1588.35822,
+            "qps": 0.8109998431841692,
+            "total_s": 22.1948255,
+            "batch_ns": [
+              1198742700,
+              1199597700,
+              1225135400,
+              1205945900,
+              1183180200,
+              1112869900,
+              1183725600,
+              1176541300,
+              1264778900,
+              1600394900,
+              1385330700,
+              1182362600,
+              1193170400,
+              1113674700,
+              1066970000,
+              1103578100,
+              1586234100,
+              1212592400
+            ]
+          },
+          "rss_peak_mib_at_end": 1397.9296875,
+          "vs_archive": {
+            "max_abs_ensemble": 3.7897520179797084e-06,
+            "max_abs_all_heads": 5.697501165968788e-06,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          }
+        },
+        "vs_archive": {
+          "max_abs_ensemble": 8.126551497511514e-06,
+          "max_abs_all_heads": 1.1304918608345815e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_serial64": {
+          "max_abs_ensemble": 1.4866993822693075e-06,
+          "max_abs_all_heads": 1.5047000552215195e-06,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "support_max_abs_vs_archive": 1.6149347414895487e-07,
+        "legacy18_from_core": {
+          "max_abs_ensemble": 3.6465559105636203e-07,
+          "max_abs_all_heads": 3.690707721659692e-07,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "torch_version": "2.8.0+cpu",
+        "cuda_build": null,
+        "torch_intraop": 4,
+        "torch_interop": 14,
+        "physical_batch": 16,
+        "unique_real_rows_per_physical_batch": 1,
+        "shapes": [
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ]
+        ],
+        "encoder_identity": {
+          "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+          "vendor_files": 19
+        },
+        "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "cohort": [
+          "rate03_batch2",
+          "rate07_batch1",
+          "rate03_batch3",
+          "rate06_batch1"
+        ],
+        "warmup": {
+          "batch": "rate03_batch1",
+          "real_rows": 16
+        },
+        "pid": 17336,
+        "rss_peak_mib": 1406.1328125,
+        "rss_now_mib": 1336.109375,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "version": "0.3.28",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "vcomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "version": null
+          }
+        ]
+      },
+      "C_CPU_B2_b16": {
+        "timing": {
+          "batches": 8,
+          "queries": 128,
+          "logical_batch": 16,
+          "p50_ms": 96.700434375,
+          "p95_ms": 131.05050125,
+          "batch_p50_ms": 1547.20695,
+          "batch_p95_ms": 2096.80802,
+          "qps": 9.839886292733972,
+          "total_s": 13.0082804,
+          "batch_ns": [
+            1398092600,
+            1609987500,
+            1696199200,
+            1484426400,
+            1781886400,
+            1443546800,
+            1327760300,
+            2266381200
+          ]
+        },
+        "original18": null,
+        "vs_archive": {
+          "max_abs_ensemble": 1.4866993822693075e-06,
+          "max_abs_all_heads": 1.5047000552215195e-06,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_serial64": {
+          "max_abs_ensemble": 8.403803320788938e-06,
+          "max_abs_all_heads": 1.1583264985404185e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "support_max_abs_vs_archive": 1.6149347414895487e-07,
+        "legacy18_from_core": {
+          "max_abs_ensemble": 3.7892736060030074e-06,
+          "max_abs_all_heads": 5.697030431406347e-06,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "torch_version": "2.8.0+cpu",
+        "cuda_build": null,
+        "torch_intraop": 4,
+        "torch_interop": 14,
+        "physical_batch": 16,
+        "unique_real_rows_per_physical_batch": 16,
+        "shapes": [
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ]
+        ],
+        "encoder_identity": {
+          "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+          "vendor_files": 19
+        },
+        "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "cohort": [
+          "rate03_batch2",
+          "rate07_batch1",
+          "rate03_batch3",
+          "rate06_batch1"
+        ],
+        "warmup": {
+          "batch": "rate03_batch1",
+          "real_rows": 16
+        },
+        "pid": 2544,
+        "rss_peak_mib": 1380.5078125,
+        "rss_now_mib": 1340.203125,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libiomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "version": "0.3.28",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "vcomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "version": null
+          }
+        ],
+        "vs_logical1_same_device": {
+          "max_abs_ensemble": 8.265177410038405e-06,
+          "max_abs_all_heads": 1.1444091796875e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        }
+      },
+      "C_GPU_B2_b1": {
+        "timing": {
+          "batches": 128,
+          "queries": 128,
+          "logical_batch": 1,
+          "p50_ms": 114.90945,
+          "p95_ms": 130.72501,
+          "batch_p50_ms": 114.90945,
+          "batch_p95_ms": 130.72501,
+          "qps": 8.699645382064434,
+          "total_s": 14.7132434,
+          "batch_ns": [
+            107091100,
+            93802300,
+            100872300,
+            97819700,
+            98086100,
+            111871300,
+            113338900,
+            110410900,
+            113567300,
+            112634900,
+            112472100,
+            112284900,
+            112042500,
+            115215400,
+            118375700,
+            105818600,
+            109683100,
+            113333300,
+            113059500,
+            110436700,
+            115837000,
+            112612700,
+            116355200,
+            112433300,
+            113546000,
+            110564000,
+            111662400,
+            117534500,
+            109476400,
+            110658800,
+            114553200,
+            111625400,
+            96150700,
+            102968700,
+            93048500,
+            94006700,
+            98861100,
+            98495500,
+            103887200,
+            111137100,
+            119208100,
+            119608900,
+            117881700,
+            111563800,
+            116628600,
+            115933900,
+            119119700,
+            114375700,
+            117297800,
+            113751100,
+            122261300,
+            118518800,
+            114988500,
+            114148700,
+            117428100,
+            116192500,
+            118102600,
+            115102200,
+            127331300,
+            117824100,
+            120580400,
+            118609900,
+            123705500,
+            116595400,
+            101747500,
+            99710200,
+            96137600,
+            96369000,
+            107328400,
+            110519700,
+            112885500,
+            110476100,
+            112728900,
+            114368200,
+            109038000,
+            113003200,
+            113618300,
+            119011400,
+            119388800,
+            119611200,
+            123738100,
+            114950500,
+            117197900,
+            115013700,
+            115542700,
+            121640100,
+            116231500,
+            119355900,
+            123405500,
+            118854300,
+            120275500,
+            131336600,
+            184986600,
+            152809900,
+            129589200,
+            139633000,
+            104760400,
+            98519100,
+            100786400,
+            103697700,
+            105997300,
+            114170700,
+            116981500,
+            119333400,
+            114868400,
+            118430700,
+            114442400,
+            115389600,
+            118450400,
+            113469100,
+            123460100,
+            124350000,
+            132574600,
+            118642300,
+            135762900,
+            138227200,
+            117165600,
+            123003400,
+            126033100,
+            120909900,
+            115043300,
+            113688000,
+            113767800,
+            121130300,
+            116846600,
+            113041300,
+            116337900,
+            119069400
+          ]
+        },
+        "original18": {
+          "timing": {
+            "batches": 18,
+            "queries": 18,
+            "logical_batch": 1,
+            "p50_ms": 97.22055,
+            "p95_ms": 120.36017499999998,
+            "batch_p50_ms": 97.22055,
+            "batch_p95_ms": 120.36017499999998,
+            "qps": 10.03160289298052,
+            "total_s": 1.7943294,
+            "batch_ns": [
+              88891400,
+              97013100,
+              87616400,
+              91534000,
+              86965000,
+              89225800,
+              97428000,
+              95287400,
+              104275500,
+              125885600,
+              114493800,
+              119385100,
+              106703800,
+              103631700,
+              95172500,
+              98259700,
+              98781500,
+              93779100
+            ]
+          },
+          "rss_peak_mib_at_end": 1611.3515625,
+          "vs_archive": {
+            "max_abs_ensemble": 1.1707029011986947e-05,
+            "max_abs_all_heads": 1.2342146515464947e-05,
+            "decision_differences": {
+              "source": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "local": {
+                "ensemble": 0,
+                "any_seed_or_ensemble": 0,
+                "per_column": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "differences": []
+          }
+        },
+        "vs_archive": {
+          "max_abs_ensemble": 1.3566574057044534e-05,
+          "max_abs_all_heads": 1.6751357740929507e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_serial64": {
+          "max_abs_ensemble": 1.6572128256342467e-05,
+          "max_abs_all_heads": 2.102277331772484e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "support_max_abs_vs_archive": 1.3099299311924995e-07,
+        "legacy18_from_core": {
+          "max_abs_ensemble": 1.1707029011986947e-05,
+          "max_abs_all_heads": 1.2342146515464947e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "torch_version": "2.5.1+cu124",
+        "cuda_build": "12.4",
+        "torch_intraop": 4,
+        "torch_interop": 14,
+        "physical_batch": 16,
+        "unique_real_rows_per_physical_batch": 1,
+        "shapes": [
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ]
+        ],
+        "encoder_identity": {
+          "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+          "vendor_files": 19
+        },
+        "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "cohort": [
+          "rate03_batch2",
+          "rate07_batch1",
+          "rate03_batch3",
+          "rate06_batch1"
+        ],
+        "warmup": {
+          "batch": "rate03_batch1",
+          "real_rows": 16
+        },
+        "pid": 12732,
+        "rss_peak_mib": 1614.0234375,
+        "rss_now_mib": 1613.953125,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "libiomp",
+            "filepath": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\lib\\libiomp5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libiomp",
+            "filepath": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\lib\\libiompstubs5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "version": "0.3.28",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "vcomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "version": null
+          }
+        ],
+        "cuda_device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "device_capability": [
+          8,
+          6
+        ],
+        "peak_cuda_allocated_mib": 793.4921875,
+        "peak_cuda_reserved_mib": 818.0,
+        "tf32_enabled": false
+      },
+      "C_GPU_B2_b16": {
+        "timing": {
+          "batches": 8,
+          "queries": 128,
+          "logical_batch": 16,
+          "p50_ms": 8.39875625,
+          "p95_ms": 8.6424671875,
+          "batch_p50_ms": 134.3801,
+          "batch_p95_ms": 138.279475,
+          "qps": 122.13288286655036,
+          "total_s": 1.0480388,
+          "batch_ns": [
+            134000600,
+            121319900,
+            134759600,
+            125164800,
+            138361900,
+            120526400,
+            138126400,
+            135779200
+          ]
+        },
+        "original18": null,
+        "vs_archive": {
+          "max_abs_ensemble": 1.3566574057044534e-05,
+          "max_abs_all_heads": 1.6751357740929507e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "vs_serial64": {
+          "max_abs_ensemble": 1.7207911131578157e-05,
+          "max_abs_all_heads": 2.102277331772484e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "support_max_abs_vs_archive": 1.9556125752107079e-07,
+        "legacy18_from_core": {
+          "max_abs_ensemble": 1.1389137572592745e-05,
+          "max_abs_all_heads": 1.234369421965198e-05,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        },
+        "torch_version": "2.5.1+cu124",
+        "cuda_build": "12.4",
+        "torch_intraop": 4,
+        "torch_interop": 14,
+        "physical_batch": 16,
+        "unique_real_rows_per_physical_batch": 16,
+        "shapes": [
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ],
+          [
+            16,
+            98
+          ]
+        ],
+        "encoder_identity": {
+          "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+          "vendor_files": 19
+        },
+        "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+        "cohort": [
+          "rate03_batch2",
+          "rate07_batch1",
+          "rate03_batch3",
+          "rate06_batch1"
+        ],
+        "warmup": {
+          "batch": "rate03_batch1",
+          "real_rows": 16
+        },
+        "pid": 16312,
+        "rss_peak_mib": 1604.8515625,
+        "rss_now_mib": 1604.80078125,
+        "threadpools": [
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+            "version": "0.3.29",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "libiomp",
+            "filepath": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\lib\\libiomp5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libiomp",
+            "filepath": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\lib\\libiompstubs5md.dll",
+            "version": null
+          },
+          {
+            "user_api": "blas",
+            "internal_api": "openblas",
+            "num_threads": 4,
+            "prefix": "libscipy_openblas",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+            "version": "0.3.28",
+            "threading_layer": "pthreads",
+            "architecture": "Haswell"
+          },
+          {
+            "user_api": "openmp",
+            "internal_api": "openmp",
+            "num_threads": 4,
+            "prefix": "vcomp",
+            "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+            "version": null
+          }
+        ],
+        "cuda_device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "device_capability": [
+          8,
+          6
+        ],
+        "peak_cuda_allocated_mib": 793.537109375,
+        "peak_cuda_reserved_mib": 818.0,
+        "tf32_enabled": false,
+        "vs_logical1_same_device": {
+          "max_abs_ensemble": 1.9073486328125e-06,
+          "max_abs_all_heads": 3.814697265625e-06,
+          "decision_differences": {
+            "source": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "local": {
+              "ensemble": 0,
+              "any_seed_or_ensemble": 0,
+              "per_column": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "differences": []
+        }
+      }
+    },
+    "timing": "From advancing the packet iterator, before reading the first required frame, through causal state, descriptor, tokenization, collation, physical E3 forward, three 790-D heads, matching and both thresholds. Offline tshark fields/anchor selection and model loading excluded. B2 single-branch integer prefilter only; score skip disabled. batch=16 operates on 16 consecutive distinct UIDs; reported per-query P50/P95 are batch service time divided by 16, with arrival waiting excluded.",
+    "GPU_boundary": "Pinned E3 CUDA forward with its host-return embedding, 790 input normalization on host, CUDA MLP and CUDA B2 distances and component reduction. Copies, output transfer and synchronization included. TF32 off.",
+    "arrival_observation": {
+      "full_batch_arrival_spans_s": [
+        99.918334391,
+        100.025206057,
+        42.849617492,
+        42.880136406,
+        99.988088575,
+        100.017118965,
+        49.990942364,
+        50.003955625
+      ],
+      "span_p50_s": 74.961145008,
+      "span_p95_s": 100.0223755748,
+      "per_query_batch_formation_wait_p50_s": 34.289561597,
+      "per_query_batch_formation_wait_p95_s": 99.45728201335
+    }
+  },
+  "decision_differences": {
+    "records": 0,
+    "file": "decision_differences.csv"
+  }
+}

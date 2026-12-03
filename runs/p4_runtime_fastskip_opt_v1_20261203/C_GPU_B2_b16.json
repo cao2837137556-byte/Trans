@@ -1,0 +1,245 @@
+{
+  "timing": {
+    "batches": 8,
+    "queries": 128,
+    "logical_batch": 16,
+    "p50_ms": 8.39875625,
+    "p95_ms": 8.6424671875,
+    "batch_p50_ms": 134.3801,
+    "batch_p95_ms": 138.279475,
+    "qps": 122.13288286655036,
+    "total_s": 1.0480388,
+    "batch_ns": [
+      134000600,
+      121319900,
+      134759600,
+      125164800,
+      138361900,
+      120526400,
+      138126400,
+      135779200
+    ]
+  },
+  "original18": null,
+  "vs_archive": {
+    "max_abs_ensemble": 1.3566574057044534e-05,
+    "max_abs_all_heads": 1.6751357740929507e-05,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "vs_serial64": {
+    "max_abs_ensemble": 1.7207911131578157e-05,
+    "max_abs_all_heads": 2.102277331772484e-05,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "support_max_abs_vs_archive": 1.9556125752107079e-07,
+  "legacy18_from_core": {
+    "max_abs_ensemble": 1.1389137572592745e-05,
+    "max_abs_all_heads": 1.234369421965198e-05,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "torch_version": "2.5.1+cu124",
+  "cuda_build": "12.4",
+  "torch_intraop": 4,
+  "torch_interop": 14,
+  "physical_batch": 16,
+  "unique_real_rows_per_physical_batch": 16,
+  "shapes": [
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ]
+  ],
+  "encoder_identity": {
+    "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+    "vendor_files": 19
+  },
+  "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+  "cohort": [
+    "rate03_batch2",
+    "rate07_batch1",
+    "rate03_batch3",
+    "rate06_batch1"
+  ],
+  "warmup": {
+    "batch": "rate03_batch1",
+    "real_rows": 16
+  },
+  "pid": 16312,
+  "rss_peak_mib": 1604.8515625,
+  "rss_now_mib": 1604.80078125,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libiomp",
+      "filepath": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\lib\\libiomp5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "D:\\study\\paper\\anomaly_detection\\paper04\\worktrees\\kitnet-exp-mainline\\runs\\p4_runtime_fastskip_opt_v1_20261203\\runtime\\cu124\\torch\\lib\\libiompstubs5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    }
+  ],
+  "cuda_device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "device_capability": [
+    8,
+    6
+  ],
+  "peak_cuda_allocated_mib": 793.537109375,
+  "peak_cuda_reserved_mib": 818.0,
+  "tf32_enabled": false,
+  "vs_logical1_same_device": {
+    "max_abs_ensemble": 1.9073486328125e-06,
+    "max_abs_all_heads": 3.814697265625e-06,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  }
+}

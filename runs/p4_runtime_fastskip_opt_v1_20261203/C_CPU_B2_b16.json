@@ -1,0 +1,237 @@
+{
+  "timing": {
+    "batches": 8,
+    "queries": 128,
+    "logical_batch": 16,
+    "p50_ms": 96.700434375,
+    "p95_ms": 131.05050125,
+    "batch_p50_ms": 1547.20695,
+    "batch_p95_ms": 2096.80802,
+    "qps": 9.839886292733972,
+    "total_s": 13.0082804,
+    "batch_ns": [
+      1398092600,
+      1609987500,
+      1696199200,
+      1484426400,
+      1781886400,
+      1443546800,
+      1327760300,
+      2266381200
+    ]
+  },
+  "original18": null,
+  "vs_archive": {
+    "max_abs_ensemble": 1.4866993822693075e-06,
+    "max_abs_all_heads": 1.5047000552215195e-06,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "vs_serial64": {
+    "max_abs_ensemble": 8.403803320788938e-06,
+    "max_abs_all_heads": 1.1583264985404185e-05,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "support_max_abs_vs_archive": 1.6149347414895487e-07,
+  "legacy18_from_core": {
+    "max_abs_ensemble": 3.7892736060030074e-06,
+    "max_abs_all_heads": 5.697030431406347e-06,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  },
+  "torch_version": "2.8.0+cpu",
+  "cuda_build": null,
+  "torch_intraop": 4,
+  "torch_interop": 14,
+  "physical_batch": 16,
+  "unique_real_rows_per_physical_batch": 16,
+  "shapes": [
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ],
+    [
+      16,
+      98
+    ]
+  ],
+  "encoder_identity": {
+    "manifest_sha256": "2f611b4695e165649cb4fc2df4b0309f621f846fa5f6f660e3c0fa0202ecc5ee",
+    "vendor_files": 19
+  },
+  "uid_order": "80ea00f3d3a24adea59e04815f91c54fc414f65a21a1796d06e324620372a4ef",
+  "cohort": [
+    "rate03_batch2",
+    "rate07_batch1",
+    "rate03_batch3",
+    "rate06_batch1"
+  ],
+  "warmup": {
+    "batch": "rate03_batch1",
+    "real_rows": 16
+  },
+  "pid": 2544,
+  "rss_peak_mib": 1380.5078125,
+  "rss_now_mib": 1340.203125,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\28371\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    }
+  ],
+  "vs_logical1_same_device": {
+    "max_abs_ensemble": 8.265177410038405e-06,
+    "max_abs_all_heads": 1.1444091796875e-05,
+    "decision_differences": {
+      "source": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "ensemble": 0,
+        "any_seed_or_ensemble": 0,
+        "per_column": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "differences": []
+  }
+}
